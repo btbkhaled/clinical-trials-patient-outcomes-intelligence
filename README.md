@@ -4,6 +4,7 @@
 
 [![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs)](https://nextjs.org)
 [![Vercel](https://img.shields.io/badge/Vercel-deployed-000000?logo=vercel)](https://vercel.com)
+[![CI](https://github.com/btbkhaled/clinical-trials-patient-outcomes-intelligence/actions/workflows/ci.yml/badge.svg)](https://github.com/btbkhaled/clinical-trials-patient-outcomes-intelligence/actions/workflows/ci.yml)
 [![Python](https://img.shields.io/badge/Python-3.12-3776AB?logo=python&logoColor=white)](https://www.python.org)
 [![ClinicalTrials.gov](https://img.shields.io/badge/ClinicalTrials.gov-API_v2-0E6B5C)](https://clinicaltrials.gov/data-api/api)
 [![Research use only](https://img.shields.io/badge/research_use_only-not_clinical-b45309)](#limitations)
