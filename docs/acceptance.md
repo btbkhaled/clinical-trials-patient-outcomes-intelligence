@@ -1,6 +1,6 @@
 # V1 acceptance checklist
 
-Status: **18 / 20 evidenced**, with 2 partial at the time of writing. A criterion is only PASS when the evidence is in the repository or the live deployment.
+Status: **19 / 20 evidenced**, with 1 partial at the time of writing. A criterion is only PASS when the evidence is in the repository or the live deployment.
 
 | # | Criterion | Status | Evidence |
 |---|---|---|---|
@@ -22,8 +22,8 @@ Status: **18 / 20 evidenced**, with 2 partial at the time of writing. A criterio
 | 16 | 11-route responsive dashboard | ✅ PASS | Next.js build; all routes static |
 | 17 | Three live interactions | ✅ PASS | Endpoint classifier, responder calculator, missing-data lab |
 | 18 | Accessibility and performance checks | 🟡 PARTIAL | Semantic layout, keyboard controls, responsive screenshots; formal axe/Lighthouse run pending |
-| 19 | Tests, type checks and CI | ✅ PASS | 20 Python tests, ruff, mypy, Next.js typecheck/build; CI workflow committed; remote CI run pending GitHub auth |
-| 20 | Public deployment and marketing kit | 🟡 PARTIAL | Vercel live at <https://clinical-trials-patient-outcomes-in.vercel.app>; README gallery and social card; GitHub public repo pending auth |
+| 19 | Tests, type checks and CI | ✅ PASS | GitHub Actions run 47553169828: Python, R, Next.js and Docker green |
+| 20 | Public deployment and marketing kit | ✅ PASS | <https://github.com/btbkhaled/clinical-trials-patient-outcomes-intelligence> · <https://clinical-trials-patient-outcomes-in.vercel.app> · tag `v1.0.0` |
 
 ## Notes
 
