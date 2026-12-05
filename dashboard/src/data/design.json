@@ -1,0 +1,366 @@
+{
+  "phase_enrollment": [
+    {
+      "phase_label": "Early phase 1",
+      "n": 95,
+      "median_enrollment": 43.0,
+      "mean_enrollment": 63.0,
+      "max_enrollment": 672.0
+    },
+    {
+      "phase_label": "Missing",
+      "n": 8,
+      "median_enrollment": 53.0,
+      "mean_enrollment": 104.38,
+      "max_enrollment": 413.0
+    },
+    {
+      "phase_label": "Not applicable",
+      "n": 7672,
+      "median_enrollment": 60.0,
+      "mean_enrollment": 155.76,
+      "max_enrollment": 250401.0
+    },
+    {
+      "phase_label": "Phase 1",
+      "n": 473,
+      "median_enrollment": 35.0,
+      "mean_enrollment": 63.54,
+      "max_enrollment": 2129.0
+    },
+    {
+      "phase_label": "Phase 2",
+      "n": 792,
+      "median_enrollment": 90.0,
+      "mean_enrollment": 204.67,
+      "max_enrollment": 10000.0
+    },
+    {
+      "phase_label": "Phase 3",
+      "n": 736,
+      "median_enrollment": 220.5,
+      "mean_enrollment": 433.32,
+      "max_enrollment": 23498.0
+    },
+    {
+      "phase_label": "Phase 4",
+      "n": 1114,
+      "median_enrollment": 80.0,
+      "mean_enrollment": 202.85,
+      "max_enrollment": 24081.0
+    }
+  ],
+  "design_mix": [
+    {
+      "phase_label": "Not applicable",
+      "allocation": "RANDOMIZED",
+      "n": 6214
+    },
+    {
+      "phase_label": "Not applicable",
+      "allocation": "NA",
+      "n": 1007
+    },
+    {
+      "phase_label": "Phase 4",
+      "allocation": "RANDOMIZED",
+      "n": 975
+    },
+    {
+      "phase_label": "Phase 2",
+      "allocation": "RANDOMIZED",
+      "n": 707
+    },
+    {
+      "phase_label": "Phase 3",
+      "allocation": "RANDOMIZED",
+      "n": 667
+    },
+    {
+      "phase_label": "Not applicable",
+      "allocation": "NON_RANDOMIZED",
+      "n": 442
+    },
+    {
+      "phase_label": "Phase 1",
+      "allocation": "RANDOMIZED",
+      "n": 339
+    },
+    {
+      "phase_label": "Phase 4",
+      "allocation": "NA",
+      "n": 90
+    },
+    {
+      "phase_label": "Phase 1",
+      "allocation": "NA",
+      "n": 86
+    },
+    {
+      "phase_label": "Early phase 1",
+      "allocation": "RANDOMIZED",
+      "n": 69
+    },
+    {
+      "phase_label": "Phase 2",
+      "allocation": "NA",
+      "n": 55
+    },
+    {
+      "phase_label": "Phase 1",
+      "allocation": "NON_RANDOMIZED",
+      "n": 51
+    },
+    {
+      "phase_label": "Phase 3",
+      "allocation": "NA",
+      "n": 48
+    },
+    {
+      "phase_label": "Phase 4",
+      "allocation": "NON_RANDOMIZED",
+      "n": 48
+    },
+    {
+      "phase_label": "Phase 3",
+      "allocation": "NON_RANDOMIZED",
+      "n": 31
+    },
+    {
+      "phase_label": "Phase 2",
+      "allocation": "NON_RANDOMIZED",
+      "n": 29
+    },
+    {
+      "phase_label": "Early phase 1",
+      "allocation": "NA",
+      "n": 20
+    },
+    {
+      "phase_label": "Missing",
+      "allocation": "RANDOMIZED",
+      "n": 6
+    },
+    {
+      "phase_label": "Early phase 1",
+      "allocation": "NON_RANDOMIZED",
+      "n": 6
+    },
+    {
+      "phase_label": "Missing",
+      "allocation": "NA",
+      "n": 2
+    }
+  ],
+  "masking": [
+    {
+      "phase_label": "Not applicable",
+      "masking": "NONE",
+      "n": 2841
+    },
+    {
+      "phase_label": "Not applicable",
+      "masking": "SINGLE",
+      "n": 2335
+    },
+    {
+      "phase_label": "Not applicable",
+      "masking": "DOUBLE",
+      "n": 1524
+    },
+    {
+      "phase_label": "Not applicable",
+      "masking": "TRIPLE",
+      "n": 598
+    },
+    {
+      "phase_label": "Not applicable",
+      "masking": "QUADRUPLE",
+      "n": 373
+    },
+    {
+      "phase_label": "Phase 4",
+      "masking": "NONE",
+      "n": 282
+    },
+    {
+      "phase_label": "Phase 3",
+      "masking": "DOUBLE",
+      "n": 261
+    },
+    {
+      "phase_label": "Phase 4",
+      "masking": "DOUBLE",
+      "n": 254
+    },
+    {
+      "phase_label": "Phase 4",
+      "masking": "QUADRUPLE",
+      "n": 231
+    },
+    {
+      "phase_label": "Phase 2",
+      "masking": "DOUBLE",
+      "n": 220
+    },
+    {
+      "phase_label": "Phase 1",
+      "masking": "NONE",
+      "n": 189
+    },
+    {
+      "phase_label": "Phase 3",
+      "masking": "QUADRUPLE",
+      "n": 187
+    },
+    {
+      "phase_label": "Phase 2",
+      "masking": "QUADRUPLE",
+      "n": 179
+    },
+    {
+      "phase_label": "Phase 4",
+      "masking": "SINGLE",
+      "n": 175
+    },
+    {
+      "phase_label": "Phase 4",
+      "masking": "TRIPLE",
+      "n": 171
+    },
+    {
+      "phase_label": "Phase 2",
+      "masking": "NONE",
+      "n": 153
+    },
+    {
+      "phase_label": "Phase 3",
+      "masking": "NONE",
+      "n": 140
+    },
+    {
+      "phase_label": "Phase 2",
+      "masking": "TRIPLE",
+      "n": 136
+    },
+    {
+      "phase_label": "Phase 1",
+      "masking": "DOUBLE",
+      "n": 107
+    },
+    {
+      "phase_label": "Phase 2",
+      "masking": "SINGLE",
+      "n": 101
+    },
+    {
+      "phase_label": "Phase 3",
+      "masking": "TRIPLE",
+      "n": 79
+    },
+    {
+      "phase_label": "Phase 3",
+      "masking": "SINGLE",
+      "n": 78
+    },
+    {
+      "phase_label": "Phase 1",
+      "masking": "QUADRUPLE",
+      "n": 71
+    },
+    {
+      "phase_label": "Phase 1",
+      "masking": "SINGLE",
+      "n": 64
+    },
+    {
+      "phase_label": "Phase 1",
+      "masking": "TRIPLE",
+      "n": 45
+    },
+    {
+      "phase_label": "Early phase 1",
+      "masking": "NONE",
+      "n": 37
+    },
+    {
+      "phase_label": "Early phase 1",
+      "masking": "SINGLE",
+      "n": 18
+    },
+    {
+      "phase_label": "Early phase 1",
+      "masking": "DOUBLE",
+      "n": 17
+    },
+    {
+      "phase_label": "Early phase 1",
+      "masking": "TRIPLE",
+      "n": 14
+    },
+    {
+      "phase_label": "Early phase 1",
+      "masking": "QUADRUPLE",
+      "n": 9
+    }
+  ],
+  "arms": [
+    {
+      "arms": 0,
+      "n": 312
+    },
+    {
+      "arms": 1,
+      "n": 1370
+    },
+    {
+      "arms": 2,
+      "n": 7206
+    },
+    {
+      "arms": 3,
+      "n": 1424
+    },
+    {
+      "arms": 4,
+      "n": 451
+    },
+    {
+      "arms": 5,
+      "n": 76
+    },
+    {
+      "arms": 6,
+      "n": 45
+    },
+    {
+      "arms": 7,
+      "n": 5
+    }
+  ],
+  "allocation_counts": {
+    "RANDOMIZED": 8977,
+    "NA": 1308,
+    "NON_RANDOMIZED": 607,
+    "Missing": 36
+  },
+  "masking_counts": {
+    "NONE": 3645,
+    "SINGLE": 2771,
+    "DOUBLE": 2384,
+    "QUADRUPLE": 1052,
+    "TRIPLE": 1045,
+    "Missing": 31
+  },
+  "intervention_model_counts": {
+    "PARALLEL": 8666,
+    "SINGLE_GROUP": 1589,
+    "CROSSOVER": 377,
+    "FACTORIAL": 154,
+    "SEQUENTIAL": 117,
+    "Missing": 25
+  },
+  "study_type_counts": {
+    "INTERVENTIONAL": 10928
+  }
+}

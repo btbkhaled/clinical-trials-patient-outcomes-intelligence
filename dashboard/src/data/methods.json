@@ -1,0 +1,77 @@
+{
+  "snapshot": "2026-12-05",
+  "sources": [
+    {
+      "name": "ClinicalTrials.gov API v2",
+      "role": "Trial registry snapshot",
+      "tier": "REAL \u00b7 registry",
+      "url": "https://clinicaltrials.gov/data-api/api"
+    },
+    {
+      "name": "PROMIS / HealthMeasures",
+      "role": "Instrument definitions and score interpretation",
+      "tier": "REAL \u00b7 literature",
+      "url": "https://www.healthmeasures.net/"
+    },
+    {
+      "name": "EQUATOR Network",
+      "role": "Reporting-guideline mapping",
+      "tier": "REAL \u00b7 literature",
+      "url": "https://www.equator-network.org/"
+    },
+    {
+      "name": "Synthetic PROM cohort",
+      "role": "Longitudinal patient-level demonstration",
+      "tier": "SYNTHETIC",
+      "url": ""
+    }
+  ],
+  "counts": {
+    "trials": 10928,
+    "outcomes": 73848,
+    "prom_patients": 2800,
+    "prom_observations": 96000
+  },
+  "artifact_manifest": [
+    {
+      "name": "endpoint_metrics.json",
+      "sha256": "be5c41282c89905eb98837f585ccf51cbb807f129d263b28a13e82e1c77aafe9",
+      "bytes": 6844
+    },
+    {
+      "name": "responder_metrics.json",
+      "sha256": "95f27df20b8f439c0211e4fba28c3e7b56f840e4047649b8627ba321a2162898",
+      "bytes": 40299
+    },
+    {
+      "name": "longitudinal.json",
+      "sha256": "0b1d08114bd8d3c5bd7a3766ab9aa621d04bb8436ece1b26b3c3edbc0d145cfe",
+      "bytes": 9195
+    },
+    {
+      "name": "missing_simulation.json",
+      "sha256": "f9f2c517b460945ed84adfb2a3a377409029a8f7afe37f34627f935c6bcdd7f1",
+      "bytes": 5631
+    },
+    {
+      "name": "prom_calibration.json",
+      "sha256": "176998f3bb2dd727a4e102c953184b1f68dbaf5e7b8fed6807b3bae5106cb3a3",
+      "bytes": 16255
+    }
+  ],
+  "data_budget_mb": 175.1,
+  "limitations": [
+    "Registry metadata are heterogeneous; outcome text is not a validated ontology.",
+    "The endpoint gold set is a single-annotator, rule-assisted audit; no inter-rater reliability claim.",
+    "The PROM cohort is synthetic and calibrated to aggregate literature, not a real patient sample.",
+    "Missing-data mechanisms are not identifiable from observed data; delta adjustment is a sensitivity analysis.",
+    "The responder model has not been externally validated and is not a clinical tool.",
+    "No causal treatment effect is estimated."
+  ],
+  "reproducibility": {
+    "python": "3.12",
+    "seed": 20261205,
+    "pipeline": "make all",
+    "dashboard": "pnpm build"
+  }
+}

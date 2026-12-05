@@ -1,0 +1,186 @@
+{
+  "rows": [
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Complete case",
+      "bias": -0.2226,
+      "rmse": 0.224,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2208,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Multiple imputation",
+      "bias": -0.019,
+      "rmse": 0.0223,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2041,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.3793,
+      "rmse": 0.3797,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2041,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Complete case",
+      "bias": -0.3817,
+      "rmse": 0.3843,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2429,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Multiple imputation",
+      "bias": -0.0312,
+      "rmse": 0.0369,
+      "coverage": 1.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.6663,
+      "rmse": 0.6672,
+      "coverage": 0.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Complete case",
+      "bias": -0.0109,
+      "rmse": 0.0229,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2247,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Multiple imputation",
+      "bias": -0.0018,
+      "rmse": 0.0097,
+      "coverage": 1.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.3996,
+      "rmse": 0.4,
+      "coverage": 0.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Complete case",
+      "bias": 0.0133,
+      "rmse": 0.0386,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2495,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Multiple imputation",
+      "bias": 0.005,
+      "rmse": 0.016,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2082,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.7026,
+      "rmse": 0.703,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2082,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Complete case",
+      "bias": -0.3268,
+      "rmse": 0.3277,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2136,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Multiple imputation",
+      "bias": -0.0663,
+      "rmse": 0.0677,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2001,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.3344,
+      "rmse": 0.335,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2001,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Complete case",
+      "bias": -0.5622,
+      "rmse": 0.5631,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2301,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Multiple imputation",
+      "bias": -0.1179,
+      "rmse": 0.1186,
+      "coverage": 0.1,
+      "mean_ci_width": 0.2002,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.5891,
+      "rmse": 0.5895,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2002,
+      "true_mean": 4.7067
+    }
+  ],
+  "replications": 30,
+  "scenarios": 18
+}

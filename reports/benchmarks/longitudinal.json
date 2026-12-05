@@ -1,0 +1,253 @@
+{
+  "mixed": {
+    "formula": "value ~ C(visit_months, Treatment(reference=0.0)) + baseline_z + age_z + female + depression + fusion + complication + C(visit_months, Treatment(reference=0.0)):baseline_z",
+    "n_observations": 10375,
+    "n_patients": 2000,
+    "fixed_effects": {
+      "Intercept": {
+        "estimate": 7.844836021481334,
+        "se": 0.05451649945207611,
+        "ci_low": 7.737985645992067,
+        "ci_high": 7.951686396970601,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": {
+        "estimate": -1.0395324780606965,
+        "se": 0.032395856819471394,
+        "ci_low": -1.1030271906751767,
+        "ci_high": -0.9760377654462162,
+        "p_value": 6.391785512811662e-226
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": {
+        "estimate": -3.181171289842018,
+        "se": 0.03261538567596525,
+        "ci_low": -3.2450962711087934,
+        "ci_high": -3.1172463085752424,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": {
+        "estimate": -3.1805782211725946,
+        "se": 0.03303073327238116,
+        "ci_low": -3.2453172687694103,
+        "ci_high": -3.115839173575779,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": {
+        "estimate": -3.2032949086767717,
+        "se": 0.03386840848399463,
+        "ci_low": -3.269675769519092,
+        "ci_high": -3.1369140478344515,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": {
+        "estimate": -3.2193130590496803,
+        "se": 0.03550519079478914,
+        "ci_low": -3.28890195427169,
+        "ci_high": -3.1497241638276705,
+        "p_value": 0.0
+      },
+      "baseline_z": {
+        "estimate": 1.4136638859250683,
+        "se": 0.03496795860605945,
+        "ci_low": 1.3451279464443044,
+        "ci_high": 1.4821998254058322,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]:baseline_z": {
+        "estimate": -0.016816608190556255,
+        "se": 0.03245287097376619,
+        "ci_low": -0.0804230664940633,
+        "ci_high": 0.04678985011295079,
+        "p_value": 0.6043288286572461
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]:baseline_z": {
+        "estimate": -0.04817048764666916,
+        "se": 0.03252876583353571,
+        "ci_low": -0.11192569714193618,
+        "ci_high": 0.015584721848597854,
+        "p_value": 0.13864437989885992
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]:baseline_z": {
+        "estimate": -0.032545721544459685,
+        "se": 0.0330865236036404,
+        "ci_low": -0.09739411618122927,
+        "ci_high": 0.0323026730923099,
+        "p_value": 0.3252852147052506
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]:baseline_z": {
+        "estimate": -0.01885466028849224,
+        "se": 0.03410735698900111,
+        "ci_low": -0.08570385159478491,
+        "ci_high": 0.047994531017800435,
+        "p_value": 0.5803980926986425
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]:baseline_z": {
+        "estimate": -0.030406368412647815,
+        "se": 0.0353015468358397,
+        "ci_low": -0.09959612880944752,
+        "ci_high": 0.03878339198415189,
+        "p_value": 0.38905495915759636
+      },
+      "age_z": {
+        "estimate": 0.022072190769670083,
+        "se": 0.02847572339471338,
+        "ci_low": -0.03373920151769279,
+        "ci_high": 0.07788358305703295,
+        "p_value": 0.4382669275525294
+      },
+      "female": {
+        "estimate": 0.004098050288827852,
+        "se": 0.057622379837938456,
+        "ci_low": -0.10883973889701848,
+        "ci_high": 0.11703583947467419,
+        "p_value": 0.9433029878468775
+      },
+      "depression": {
+        "estimate": 0.04234190653309136,
+        "se": 0.07280421441416636,
+        "ci_low": -0.10035173164140657,
+        "ci_high": 0.1850355447075893,
+        "p_value": 0.5608456243847824
+      },
+      "fusion": {
+        "estimate": 0.04280315987141348,
+        "se": 0.061254292527880325,
+        "ci_low": -0.0772530473817129,
+        "ci_high": 0.16285936712453986,
+        "p_value": 0.48469069928607766
+      },
+      "complication": {
+        "estimate": -0.04988221634346867,
+        "se": 0.10637647848679757,
+        "ci_low": -0.25837628297979176,
+        "ci_high": 0.15861185029285443,
+        "p_value": 0.6391257579340647
+      },
+      "Group Var": {
+        "estimate": 1.4390136831314824,
+        "se": 0.057420105618565594,
+        "ci_low": 1.3264723441306079,
+        "ci_high": 1.5515550221323569,
+        "p_value": 1.3198434016753428e-138
+      }
+    },
+    "random_effect_variance": 1.4283707488661646,
+    "residual_variance": 0.99260400759904,
+    "icc": 0.589998200126501,
+    "converged": true,
+    "log_likelihood": -16824.410678757333,
+    "aic": NaN
+  },
+  "gee": {
+    "formula": "value ~ C(visit_months, Treatment(reference=0.0)) + baseline_z + age_z + female + depression + fusion + complication",
+    "params": {
+      "Intercept": 7.8453120460990515,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": -1.03988726441755,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": -3.1812956898281763,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": -3.180533316605162,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": -3.203380351212266,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": -3.219503527833534,
+      "baseline_z": 1.3901430317266008,
+      "age_z": 0.022217029592587957,
+      "female": 0.004181389330329748,
+      "depression": 0.042513239140191006,
+      "fusion": 0.042671352308022194,
+      "complication": -0.04996668761918265
+    },
+    "bse": {
+      "Intercept": 0.0430812567415948,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": 0.022457359126852396,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": 0.047622377547011686,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": 0.04560479512336163,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": 0.04416079418178563,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": 0.044706898835464026,
+      "baseline_z": 0.028159073209416206,
+      "age_z": 0.027976293521476254,
+      "female": 0.05759363852327027,
+      "depression": 0.0711026759872155,
+      "fusion": 0.061304002248027685,
+      "complication": 0.10479049693782712
+    },
+    "ci_low": {
+      "Intercept": 7.760874334476802,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": -1.0839028794940626,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": -3.2746338346784882,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": -3.269917072569279,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": -3.289933917337252,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": -3.3071274394115195,
+      "baseline_z": 1.3349522623981183,
+      "age_z": -0.03261549813042674,
+      "female": -0.10870006791389861,
+      "depression": -0.0968454449991723,
+      "fusion": -0.07748228420627457,
+      "complication": -0.2553522875393786
+    },
+    "ci_high": {
+      "Intercept": 7.929749757721301,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": -0.9958716493410376,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": -3.0879575449778645,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": -3.0911495606410453,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": -3.11682678508728,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": -3.131879616255549,
+      "baseline_z": 1.4453338010550834,
+      "age_z": 0.07704955731560265,
+      "female": 0.1170628465745581,
+      "depression": 0.18187192327955432,
+      "fusion": 0.16282498882231897,
+      "complication": 0.15541891230101332
+    },
+    "n_observations": 10375,
+    "n_patients": 2000
+  },
+  "kaplan_meier": {
+    "n": 1947,
+    "events": 1420,
+    "median_time_to_mcid": 3.0,
+    "survival_at_3m": 0.39311799682967286,
+    "survival_at_12m": 0.2832808268559702,
+    "survival_at_24m": 0.24940245824978563
+  },
+  "cox": {
+    "concordance": 0.5237677469800173,
+    "n": 1947,
+    "events": 1420,
+    "ph_test": [
+      {
+        "covariate": "age_z",
+        "test_statistic": 2.239727424338458,
+        "p": 0.1345046887552687,
+        "-log2(p)": 2.894271629718322
+      },
+      {
+        "covariate": "baseline_z",
+        "test_statistic": 2.9936770049074495,
+        "p": 0.08359016314517384,
+        "-log2(p)": 3.580523013218238
+      },
+      {
+        "covariate": "complication",
+        "test_statistic": 1.625939179751312,
+        "p": 0.20226563832597852,
+        "-log2(p)": 2.305676844824738
+      },
+      {
+        "covariate": "depression",
+        "test_statistic": 0.606225387637543,
+        "p": 0.4362125684398852,
+        "-log2(p)": 1.1968967564431556
+      },
+      {
+        "covariate": "female",
+        "test_statistic": 0.2923915669213709,
+        "p": 0.5886920183866508,
+        "-log2(p)": 0.7644150274746127
+      },
+      {
+        "covariate": "fusion",
+        "test_statistic": 0.3858250918499262,
+        "p": 0.5345021151570715,
+        "-log2(p)": 0.9037324378291925
+      }
+    ]
+  }
+}

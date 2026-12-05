@@ -1,0 +1,743 @@
+{
+  "patients": 2800,
+  "observations": 96000,
+  "synthetic": true,
+  "calibration": [
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit_months": 0.0,
+      "n_observed": 2000,
+      "mean": 7.8975,
+      "sd": 1.4988,
+      "target": 8.03,
+      "difference": -0.1325
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit_months": 0.25,
+      "n_observed": 1842,
+      "mean": 6.8333,
+      "sd": 1.6291,
+      "target": 7.03,
+      "difference": -0.1967
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit_months": 3.0,
+      "n_observed": 1805,
+      "mean": 4.6624,
+      "sd": 2.4419,
+      "target": 4.76,
+      "difference": -0.0976
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit_months": 6.0,
+      "n_observed": 1735,
+      "mean": 4.6313,
+      "sd": 2.3589,
+      "target": 4.72,
+      "difference": -0.0887
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit_months": 12.0,
+      "n_observed": 1604,
+      "mean": 4.6213,
+      "sd": 2.2978,
+      "target": 4.69,
+      "difference": -0.0687
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit_months": 24.0,
+      "n_observed": 1389,
+      "mean": 4.6102,
+      "sd": 2.2879,
+      "target": 4.61,
+      "difference": 0.0002
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 0.0,
+      "n_observed": 2000,
+      "mean": 0.36,
+      "sd": 0.1696,
+      "target": 0.36,
+      "difference": -0.0
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 0.25,
+      "n_observed": 1865,
+      "mean": 0.4514,
+      "sd": 0.1716,
+      "target": 0.45,
+      "difference": 0.0014
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 3.0,
+      "n_observed": 1811,
+      "mean": 0.5513,
+      "sd": 0.1661,
+      "target": 0.55,
+      "difference": 0.0013
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 6.0,
+      "n_observed": 1700,
+      "mean": 0.5967,
+      "sd": 0.17,
+      "target": 0.6,
+      "difference": -0.0033
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 12.0,
+      "n_observed": 1534,
+      "mean": 0.6412,
+      "sd": 0.1726,
+      "target": 0.64,
+      "difference": 0.0012
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 24.0,
+      "n_observed": 1345,
+      "mean": 0.6396,
+      "sd": 0.1921,
+      "target": 0.64,
+      "difference": -0.0004
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 0.0,
+      "n_observed": 2000,
+      "mean": 49.7481,
+      "sd": 12.9768,
+      "target": 50.0,
+      "difference": -0.2519
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 0.25,
+      "n_observed": 1872,
+      "mean": 55.5705,
+      "sd": 12.887,
+      "target": 56.0,
+      "difference": -0.4295
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 3.0,
+      "n_observed": 1804,
+      "mean": 60.6371,
+      "sd": 12.9259,
+      "target": 61.0,
+      "difference": -0.3629
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 6.0,
+      "n_observed": 1703,
+      "mean": 64.1539,
+      "sd": 12.9727,
+      "target": 64.0,
+      "difference": 0.1539
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 12.0,
+      "n_observed": 1563,
+      "mean": 64.4467,
+      "sd": 12.6836,
+      "target": 65.0,
+      "difference": -0.5533
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 24.0,
+      "n_observed": 1374,
+      "mean": 64.5232,
+      "sd": 13.1344,
+      "target": 65.0,
+      "difference": -0.4768
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 0.0,
+      "n_observed": 2000,
+      "mean": 6.6217,
+      "sd": 1.4828,
+      "target": 6.6,
+      "difference": 0.0217
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 0.25,
+      "n_observed": 1879,
+      "mean": 5.6141,
+      "sd": 1.4712,
+      "target": 5.6,
+      "difference": 0.0141
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 3.0,
+      "n_observed": 1823,
+      "mean": 4.5988,
+      "sd": 1.5173,
+      "target": 4.6,
+      "difference": -0.0012
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 6.0,
+      "n_observed": 1717,
+      "mean": 4.4295,
+      "sd": 1.5144,
+      "target": 4.4,
+      "difference": 0.0295
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 12.0,
+      "n_observed": 1533,
+      "mean": 4.2115,
+      "sd": 1.531,
+      "target": 4.2,
+      "difference": 0.0115
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 24.0,
+      "n_observed": 1388,
+      "mean": 4.2391,
+      "sd": 1.5352,
+      "target": 4.2,
+      "difference": 0.0391
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 0.0,
+      "n_observed": 2000,
+      "mean": 33.9191,
+      "sd": 4.8218,
+      "target": 34.0,
+      "difference": -0.0809
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 0.25,
+      "n_observed": 1872,
+      "mean": 36.8518,
+      "sd": 4.7949,
+      "target": 37.0,
+      "difference": -0.1482
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 3.0,
+      "n_observed": 1790,
+      "mean": 39.8018,
+      "sd": 4.773,
+      "target": 40.0,
+      "difference": -0.1982
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 6.0,
+      "n_observed": 1726,
+      "mean": 41.9495,
+      "sd": 4.7772,
+      "target": 42.0,
+      "difference": -0.0505
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 12.0,
+      "n_observed": 1536,
+      "mean": 42.9498,
+      "sd": 4.8989,
+      "target": 43.0,
+      "difference": -0.0502
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 24.0,
+      "n_observed": 1372,
+      "mean": 42.9292,
+      "sd": 4.7935,
+      "target": 43.0,
+      "difference": -0.0708
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 0.0,
+      "n_observed": 2000,
+      "mean": 2.5141,
+      "sd": 0.7505,
+      "target": 2.5,
+      "difference": 0.0141
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 0.25,
+      "n_observed": 1881,
+      "mean": 3.2011,
+      "sd": 0.7742,
+      "target": 3.2,
+      "difference": 0.0011
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 3.0,
+      "n_observed": 1832,
+      "mean": 3.6912,
+      "sd": 0.7355,
+      "target": 3.7,
+      "difference": -0.0088
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 6.0,
+      "n_observed": 1731,
+      "mean": 3.8701,
+      "sd": 0.7389,
+      "target": 3.9,
+      "difference": -0.0299
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 12.0,
+      "n_observed": 1588,
+      "mean": 3.9498,
+      "sd": 0.7026,
+      "target": 4.0,
+      "difference": -0.0502
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 24.0,
+      "n_observed": 1411,
+      "mean": 3.9547,
+      "sd": 0.7087,
+      "target": 4.0,
+      "difference": -0.0453
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 0.0,
+      "n_observed": 800,
+      "mean": 0.4509,
+      "sd": 0.1736,
+      "target": 0.45,
+      "difference": 0.0009
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 0.25,
+      "n_observed": 752,
+      "mean": 0.5216,
+      "sd": 0.1761,
+      "target": 0.52,
+      "difference": 0.0016
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 3.0,
+      "n_observed": 694,
+      "mean": 0.6142,
+      "sd": 0.1742,
+      "target": 0.61,
+      "difference": 0.0042
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 6.0,
+      "n_observed": 660,
+      "mean": 0.6772,
+      "sd": 0.1638,
+      "target": 0.68,
+      "difference": -0.0028
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 12.0,
+      "n_observed": 614,
+      "mean": 0.717,
+      "sd": 0.1673,
+      "target": 0.72,
+      "difference": -0.003
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 24.0,
+      "n_observed": 530,
+      "mean": 0.7275,
+      "sd": 0.1843,
+      "target": 0.72,
+      "difference": 0.0075
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 0.0,
+      "n_observed": 800,
+      "mean": 52.1238,
+      "sd": 13.0669,
+      "target": 52.0,
+      "difference": 0.1238
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 0.25,
+      "n_observed": 732,
+      "mean": 58.1215,
+      "sd": 13.5129,
+      "target": 58.0,
+      "difference": 0.1215
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 3.0,
+      "n_observed": 712,
+      "mean": 64.4567,
+      "sd": 13.382,
+      "target": 64.0,
+      "difference": 0.4567
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 6.0,
+      "n_observed": 678,
+      "mean": 68.0044,
+      "sd": 13.2934,
+      "target": 68.0,
+      "difference": 0.0044
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 12.0,
+      "n_observed": 581,
+      "mean": 69.5408,
+      "sd": 13.1439,
+      "target": 70.0,
+      "difference": -0.4592
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit_months": 24.0,
+      "n_observed": 526,
+      "mean": 69.4154,
+      "sd": 12.7142,
+      "target": 70.0,
+      "difference": -0.5846
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 0.0,
+      "n_observed": 800,
+      "mean": 5.9971,
+      "sd": 1.4816,
+      "target": 6.0,
+      "difference": -0.0029
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 0.25,
+      "n_observed": 740,
+      "mean": 5.2363,
+      "sd": 1.4307,
+      "target": 5.2,
+      "difference": 0.0363
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 3.0,
+      "n_observed": 711,
+      "mean": 4.2355,
+      "sd": 1.4287,
+      "target": 4.2,
+      "difference": 0.0355
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 6.0,
+      "n_observed": 669,
+      "mean": 3.6219,
+      "sd": 1.4358,
+      "target": 3.5,
+      "difference": 0.1219
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 12.0,
+      "n_observed": 608,
+      "mean": 3.0609,
+      "sd": 1.4921,
+      "target": 3.0,
+      "difference": 0.0609
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit_months": 24.0,
+      "n_observed": 527,
+      "mean": 3.0786,
+      "sd": 1.4694,
+      "target": 3.0,
+      "difference": 0.0786
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 0.0,
+      "n_observed": 800,
+      "mean": 33.0975,
+      "sd": 4.7947,
+      "target": 33.0,
+      "difference": 0.0975
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 0.25,
+      "n_observed": 722,
+      "mean": 36.0267,
+      "sd": 4.7967,
+      "target": 36.0,
+      "difference": 0.0267
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 3.0,
+      "n_observed": 692,
+      "mean": 38.9597,
+      "sd": 4.6954,
+      "target": 39.0,
+      "difference": -0.0403
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 6.0,
+      "n_observed": 668,
+      "mean": 40.7831,
+      "sd": 4.838,
+      "target": 41.0,
+      "difference": -0.2169
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 12.0,
+      "n_observed": 611,
+      "mean": 41.8466,
+      "sd": 4.7054,
+      "target": 42.0,
+      "difference": -0.1534
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit_months": 24.0,
+      "n_observed": 515,
+      "mean": 42.1017,
+      "sd": 4.6528,
+      "target": 42.0,
+      "difference": 0.1017
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 0.0,
+      "n_observed": 800,
+      "mean": 2.5292,
+      "sd": 0.7394,
+      "target": 2.5,
+      "difference": 0.0292
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 0.25,
+      "n_observed": 730,
+      "mean": 3.3371,
+      "sd": 0.791,
+      "target": 3.3,
+      "difference": 0.0371
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 3.0,
+      "n_observed": 699,
+      "mean": 3.7975,
+      "sd": 0.7307,
+      "target": 3.8,
+      "difference": -0.0025
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 6.0,
+      "n_observed": 665,
+      "mean": 4.0073,
+      "sd": 0.7002,
+      "target": 4.0,
+      "difference": 0.0073
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 12.0,
+      "n_observed": 594,
+      "mean": 4.1154,
+      "sd": 0.682,
+      "target": 4.1,
+      "difference": 0.0154
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit_months": 24.0,
+      "n_observed": 525,
+      "mean": 4.0463,
+      "sd": 0.7353,
+      "target": 4.1,
+      "difference": -0.0537
+    }
+  ],
+  "missingness": [
+    {
+      "cohort": "SYN-SPINE-01",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "visit_months": 0.25,
+      "observed_fraction": 0.9342,
+      "missing_fraction": 0.0657
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "visit_months": 3.0,
+      "observed_fraction": 0.9054,
+      "missing_fraction": 0.0946
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "visit_months": 6.0,
+      "observed_fraction": 0.8593,
+      "missing_fraction": 0.1407
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "visit_months": 12.0,
+      "observed_fraction": 0.7798,
+      "missing_fraction": 0.2202
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "visit_months": 24.0,
+      "observed_fraction": 0.6899,
+      "missing_fraction": 0.3101
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "visit_months": 0.25,
+      "observed_fraction": 0.919,
+      "missing_fraction": 0.081
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "visit_months": 3.0,
+      "observed_fraction": 0.877,
+      "missing_fraction": 0.123
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "visit_months": 6.0,
+      "observed_fraction": 0.835,
+      "missing_fraction": 0.165
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "visit_months": 12.0,
+      "observed_fraction": 0.752,
+      "missing_fraction": 0.248
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "visit_months": 24.0,
+      "observed_fraction": 0.6558,
+      "missing_fraction": 0.3442
+    }
+  ],
+  "max_abs_difference": 0.5845760456273581,
+  "mean_abs_difference": 0.09960621587023546
+}

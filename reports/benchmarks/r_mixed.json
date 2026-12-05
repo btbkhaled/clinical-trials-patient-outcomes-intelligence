@@ -1,0 +1,21 @@
+{
+  "n_observations": 10375,
+  "n_patients": 2000,
+  "fixed_effects": {
+    "(Intercept)": 7.845258,
+    "visit0.25": -1.039948,
+    "visit3": -3.181504,
+    "visit6": -3.180809,
+    "visit12": -3.203732,
+    "visit24": -3.219631,
+    "baseline_z": 1.390184,
+    "age_z": 0.02212,
+    "female": 0.004178,
+    "depression": 0.042777,
+    "fusion": 0.042681,
+    "complication": -0.049898
+  },
+  "random_intercept_sd": 1.195142,
+  "residual_sd": 0.996152,
+  "log_likelihood": -16812.576106
+}

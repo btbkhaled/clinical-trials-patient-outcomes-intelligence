@@ -1,0 +1,531 @@
+{
+  "by_outcome_visit": [
+    {
+      "outcome": "COMI",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "outcome": "COMI",
+      "visit_months": 0.25,
+      "observed_fraction": 0.921,
+      "missing_fraction": 0.079
+    },
+    {
+      "outcome": "COMI",
+      "visit_months": 3.0,
+      "observed_fraction": 0.9025,
+      "missing_fraction": 0.0975
+    },
+    {
+      "outcome": "COMI",
+      "visit_months": 6.0,
+      "observed_fraction": 0.8675,
+      "missing_fraction": 0.1325
+    },
+    {
+      "outcome": "COMI",
+      "visit_months": 12.0,
+      "observed_fraction": 0.802,
+      "missing_fraction": 0.198
+    },
+    {
+      "outcome": "COMI",
+      "visit_months": 24.0,
+      "observed_fraction": 0.6945,
+      "missing_fraction": 0.3055
+    },
+    {
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 0.25,
+      "observed_fraction": 0.9325,
+      "missing_fraction": 0.0675
+    },
+    {
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 3.0,
+      "observed_fraction": 0.9055,
+      "missing_fraction": 0.0945
+    },
+    {
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 6.0,
+      "observed_fraction": 0.85,
+      "missing_fraction": 0.15
+    },
+    {
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 12.0,
+      "observed_fraction": 0.767,
+      "missing_fraction": 0.233
+    },
+    {
+      "outcome": "EQ5D_INDEX",
+      "visit_months": 24.0,
+      "observed_fraction": 0.6725,
+      "missing_fraction": 0.3275
+    },
+    {
+      "outcome": "EQ_VAS",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "outcome": "EQ_VAS",
+      "visit_months": 0.25,
+      "observed_fraction": 0.936,
+      "missing_fraction": 0.064
+    },
+    {
+      "outcome": "EQ_VAS",
+      "visit_months": 3.0,
+      "observed_fraction": 0.902,
+      "missing_fraction": 0.098
+    },
+    {
+      "outcome": "EQ_VAS",
+      "visit_months": 6.0,
+      "observed_fraction": 0.8515,
+      "missing_fraction": 0.1485
+    },
+    {
+      "outcome": "EQ_VAS",
+      "visit_months": 12.0,
+      "observed_fraction": 0.7815,
+      "missing_fraction": 0.2185
+    },
+    {
+      "outcome": "EQ_VAS",
+      "visit_months": 24.0,
+      "observed_fraction": 0.687,
+      "missing_fraction": 0.313
+    },
+    {
+      "outcome": "PAIN_NRS",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "outcome": "PAIN_NRS",
+      "visit_months": 0.25,
+      "observed_fraction": 0.9395,
+      "missing_fraction": 0.0605
+    },
+    {
+      "outcome": "PAIN_NRS",
+      "visit_months": 3.0,
+      "observed_fraction": 0.9115,
+      "missing_fraction": 0.0885
+    },
+    {
+      "outcome": "PAIN_NRS",
+      "visit_months": 6.0,
+      "observed_fraction": 0.8585,
+      "missing_fraction": 0.1415
+    },
+    {
+      "outcome": "PAIN_NRS",
+      "visit_months": 12.0,
+      "observed_fraction": 0.7665,
+      "missing_fraction": 0.2335
+    },
+    {
+      "outcome": "PAIN_NRS",
+      "visit_months": 24.0,
+      "observed_fraction": 0.694,
+      "missing_fraction": 0.306
+    },
+    {
+      "outcome": "PROMIS_PF",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "outcome": "PROMIS_PF",
+      "visit_months": 0.25,
+      "observed_fraction": 0.936,
+      "missing_fraction": 0.064
+    },
+    {
+      "outcome": "PROMIS_PF",
+      "visit_months": 3.0,
+      "observed_fraction": 0.895,
+      "missing_fraction": 0.105
+    },
+    {
+      "outcome": "PROMIS_PF",
+      "visit_months": 6.0,
+      "observed_fraction": 0.863,
+      "missing_fraction": 0.137
+    },
+    {
+      "outcome": "PROMIS_PF",
+      "visit_months": 12.0,
+      "observed_fraction": 0.768,
+      "missing_fraction": 0.232
+    },
+    {
+      "outcome": "PROMIS_PF",
+      "visit_months": 24.0,
+      "observed_fraction": 0.686,
+      "missing_fraction": 0.314
+    },
+    {
+      "outcome": "SATISFACTION",
+      "visit_months": 0.0,
+      "observed_fraction": 1.0,
+      "missing_fraction": 0.0
+    },
+    {
+      "outcome": "SATISFACTION",
+      "visit_months": 0.25,
+      "observed_fraction": 0.9405,
+      "missing_fraction": 0.0595
+    },
+    {
+      "outcome": "SATISFACTION",
+      "visit_months": 3.0,
+      "observed_fraction": 0.916,
+      "missing_fraction": 0.084
+    },
+    {
+      "outcome": "SATISFACTION",
+      "visit_months": 6.0,
+      "observed_fraction": 0.8655,
+      "missing_fraction": 0.1345
+    },
+    {
+      "outcome": "SATISFACTION",
+      "visit_months": 12.0,
+      "observed_fraction": 0.794,
+      "missing_fraction": 0.206
+    },
+    {
+      "outcome": "SATISFACTION",
+      "visit_months": 24.0,
+      "observed_fraction": 0.7055,
+      "missing_fraction": 0.2945
+    }
+  ],
+  "patterns": [
+    {
+      "pattern": "111111",
+      "n": 1010
+    },
+    {
+      "pattern": "111110",
+      "n": 311
+    },
+    {
+      "pattern": "111101",
+      "n": 124
+    },
+    {
+      "pattern": "111100",
+      "n": 103
+    },
+    {
+      "pattern": "111011",
+      "n": 83
+    },
+    {
+      "pattern": "110111",
+      "n": 54
+    },
+    {
+      "pattern": "100000",
+      "n": 53
+    },
+    {
+      "pattern": "101111",
+      "n": 48
+    },
+    {
+      "pattern": "111000",
+      "n": 39
+    },
+    {
+      "pattern": "111010",
+      "n": 31
+    },
+    {
+      "pattern": "110110",
+      "n": 20
+    },
+    {
+      "pattern": "110000",
+      "n": 19
+    },
+    {
+      "pattern": "101110",
+      "n": 17
+    },
+    {
+      "pattern": "111001",
+      "n": 14
+    },
+    {
+      "pattern": "110101",
+      "n": 13
+    }
+  ],
+  "complete_cases": 1010,
+  "patients": 2000,
+  "simulation": {
+    "rows": [
+      {
+        "mechanism": "MAR",
+        "rate": 0.2,
+        "method": "Complete case",
+        "bias": -0.2222,
+        "rmse": 0.2237,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2211,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.2,
+        "method": "Multiple imputation",
+        "bias": -0.0172,
+        "rmse": 0.0211,
+        "coverage": 1.0,
+        "mean_ci_width": 0.2037,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.2,
+        "method": "Delta-adjusted MI (\u03b4=1)",
+        "bias": 0.1827,
+        "rmse": 0.1832,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2037,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.2,
+        "method": "Delta-adjusted MI (\u03b4=2)",
+        "bias": 0.3825,
+        "rmse": 0.383,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2037,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.35,
+        "method": "Complete case",
+        "bias": -0.3903,
+        "rmse": 0.3918,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2428,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.35,
+        "method": "Multiple imputation",
+        "bias": -0.0334,
+        "rmse": 0.038,
+        "coverage": 1.0,
+        "mean_ci_width": 0.2058,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.35,
+        "method": "Delta-adjusted MI (\u03b4=1)",
+        "bias": 0.3163,
+        "rmse": 0.3169,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2058,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MAR",
+        "rate": 0.35,
+        "method": "Delta-adjusted MI (\u03b4=2)",
+        "bias": 0.6659,
+        "rmse": 0.6665,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2058,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.2,
+        "method": "Complete case",
+        "bias": -0.0013,
+        "rmse": 0.0248,
+        "coverage": 1.0,
+        "mean_ci_width": 0.2249,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.2,
+        "method": "Multiple imputation",
+        "bias": -0.0003,
+        "rmse": 0.0101,
+        "coverage": 1.0,
+        "mean_ci_width": 0.205,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.2,
+        "method": "Delta-adjusted MI (\u03b4=1)",
+        "bias": 0.1999,
+        "rmse": 0.2004,
+        "coverage": 0.0,
+        "mean_ci_width": 0.205,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.2,
+        "method": "Delta-adjusted MI (\u03b4=2)",
+        "bias": 0.4001,
+        "rmse": 0.4006,
+        "coverage": 0.0,
+        "mean_ci_width": 0.205,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.35,
+        "method": "Complete case",
+        "bias": 0.0018,
+        "rmse": 0.0401,
+        "coverage": 0.99,
+        "mean_ci_width": 0.2495,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.35,
+        "method": "Multiple imputation",
+        "bias": -0.0003,
+        "rmse": 0.0176,
+        "coverage": 1.0,
+        "mean_ci_width": 0.2075,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.35,
+        "method": "Delta-adjusted MI (\u03b4=1)",
+        "bias": 0.3506,
+        "rmse": 0.3512,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2075,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MCAR",
+        "rate": 0.35,
+        "method": "Delta-adjusted MI (\u03b4=2)",
+        "bias": 0.7015,
+        "rmse": 0.702,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2075,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.2,
+        "method": "Complete case",
+        "bias": -0.3297,
+        "rmse": 0.3307,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2134,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.2,
+        "method": "Multiple imputation",
+        "bias": -0.0677,
+        "rmse": 0.0688,
+        "coverage": 0.99,
+        "mean_ci_width": 0.2004,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.2,
+        "method": "Delta-adjusted MI (\u03b4=1)",
+        "bias": 0.1318,
+        "rmse": 0.1325,
+        "coverage": 0.005,
+        "mean_ci_width": 0.2004,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.2,
+        "method": "Delta-adjusted MI (\u03b4=2)",
+        "bias": 0.3312,
+        "rmse": 0.3317,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2004,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.35,
+        "method": "Complete case",
+        "bias": -0.5534,
+        "rmse": 0.5545,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2299,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.35,
+        "method": "Multiple imputation",
+        "bias": -0.1179,
+        "rmse": 0.1192,
+        "coverage": 0.205,
+        "mean_ci_width": 0.2002,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.35,
+        "method": "Delta-adjusted MI (\u03b4=1)",
+        "bias": 0.2312,
+        "rmse": 0.232,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2002,
+        "true_mean": 4.7067
+      },
+      {
+        "mechanism": "MNAR",
+        "rate": 0.35,
+        "method": "Delta-adjusted MI (\u03b4=2)",
+        "bias": 0.5802,
+        "rmse": 0.5807,
+        "coverage": 0.0,
+        "mean_ci_width": 0.2002,
+        "true_mean": 4.7067
+      }
+    ],
+    "replications": 200,
+    "scenarios": 24,
+    "delta_note": "Delta-adjusted MI is a sensitivity analysis, not a preferred estimator; the sign and size of delta encode an untestable MNAR assumption."
+  }
+}

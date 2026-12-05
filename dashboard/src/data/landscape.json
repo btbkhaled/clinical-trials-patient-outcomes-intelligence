@@ -1,0 +1,529 @@
+{
+  "total_trials": 10928,
+  "year_min": 2000,
+  "year_max": 2026,
+  "year_counts": [
+    {
+      "year": 2000,
+      "n": 34
+    },
+    {
+      "year": 2001,
+      "n": 40
+    },
+    {
+      "year": 2002,
+      "n": 59
+    },
+    {
+      "year": 2003,
+      "n": 102
+    },
+    {
+      "year": 2004,
+      "n": 141
+    },
+    {
+      "year": 2005,
+      "n": 130
+    },
+    {
+      "year": 2006,
+      "n": 227
+    },
+    {
+      "year": 2007,
+      "n": 235
+    },
+    {
+      "year": 2008,
+      "n": 229
+    },
+    {
+      "year": 2009,
+      "n": 276
+    },
+    {
+      "year": 2010,
+      "n": 269
+    },
+    {
+      "year": 2011,
+      "n": 322
+    },
+    {
+      "year": 2012,
+      "n": 319
+    },
+    {
+      "year": 2013,
+      "n": 345
+    },
+    {
+      "year": 2014,
+      "n": 440
+    },
+    {
+      "year": 2015,
+      "n": 472
+    },
+    {
+      "year": 2016,
+      "n": 473
+    },
+    {
+      "year": 2017,
+      "n": 523
+    },
+    {
+      "year": 2018,
+      "n": 558
+    },
+    {
+      "year": 2019,
+      "n": 603
+    },
+    {
+      "year": 2020,
+      "n": 571
+    },
+    {
+      "year": 2021,
+      "n": 720
+    },
+    {
+      "year": 2022,
+      "n": 750
+    },
+    {
+      "year": 2023,
+      "n": 726
+    },
+    {
+      "year": 2024,
+      "n": 711
+    },
+    {
+      "year": 2025,
+      "n": 818
+    },
+    {
+      "year": 2026,
+      "n": 835
+    }
+  ],
+  "year_phase": [
+    {
+      "year": 2000,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 8,
+      "Phase 1": 2,
+      "Phase 2": 2,
+      "Phase 3": 14,
+      "Phase 4": 8
+    },
+    {
+      "year": 2001,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 20,
+      "Phase 1": 0,
+      "Phase 2": 5,
+      "Phase 3": 7,
+      "Phase 4": 8
+    },
+    {
+      "year": 2002,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 20,
+      "Phase 1": 3,
+      "Phase 2": 8,
+      "Phase 3": 15,
+      "Phase 4": 13
+    },
+    {
+      "year": 2003,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 42,
+      "Phase 1": 4,
+      "Phase 2": 8,
+      "Phase 3": 28,
+      "Phase 4": 20
+    },
+    {
+      "year": 2004,
+      "Early phase 1": 1,
+      "Missing": 0,
+      "Not applicable": 40,
+      "Phase 1": 5,
+      "Phase 2": 26,
+      "Phase 3": 38,
+      "Phase 4": 31
+    },
+    {
+      "year": 2005,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 50,
+      "Phase 1": 12,
+      "Phase 2": 19,
+      "Phase 3": 20,
+      "Phase 4": 29
+    },
+    {
+      "year": 2006,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 93,
+      "Phase 1": 20,
+      "Phase 2": 32,
+      "Phase 3": 38,
+      "Phase 4": 44
+    },
+    {
+      "year": 2007,
+      "Early phase 1": 2,
+      "Missing": 0,
+      "Not applicable": 90,
+      "Phase 1": 19,
+      "Phase 2": 34,
+      "Phase 3": 48,
+      "Phase 4": 42
+    },
+    {
+      "year": 2008,
+      "Early phase 1": 3,
+      "Missing": 0,
+      "Not applicable": 103,
+      "Phase 1": 19,
+      "Phase 2": 26,
+      "Phase 3": 38,
+      "Phase 4": 40
+    },
+    {
+      "year": 2009,
+      "Early phase 1": 0,
+      "Missing": 0,
+      "Not applicable": 133,
+      "Phase 1": 16,
+      "Phase 2": 45,
+      "Phase 3": 40,
+      "Phase 4": 42
+    },
+    {
+      "year": 2010,
+      "Early phase 1": 4,
+      "Missing": 0,
+      "Not applicable": 127,
+      "Phase 1": 20,
+      "Phase 2": 30,
+      "Phase 3": 28,
+      "Phase 4": 60
+    },
+    {
+      "year": 2011,
+      "Early phase 1": 1,
+      "Missing": 0,
+      "Not applicable": 186,
+      "Phase 1": 19,
+      "Phase 2": 40,
+      "Phase 3": 28,
+      "Phase 4": 48
+    },
+    {
+      "year": 2012,
+      "Early phase 1": 3,
+      "Missing": 0,
+      "Not applicable": 185,
+      "Phase 1": 20,
+      "Phase 2": 34,
+      "Phase 3": 32,
+      "Phase 4": 45
+    },
+    {
+      "year": 2013,
+      "Early phase 1": 1,
+      "Missing": 1,
+      "Not applicable": 212,
+      "Phase 1": 21,
+      "Phase 2": 29,
+      "Phase 3": 29,
+      "Phase 4": 52
+    },
+    {
+      "year": 2014,
+      "Early phase 1": 4,
+      "Missing": 0,
+      "Not applicable": 295,
+      "Phase 1": 18,
+      "Phase 2": 36,
+      "Phase 3": 25,
+      "Phase 4": 62
+    },
+    {
+      "year": 2015,
+      "Early phase 1": 6,
+      "Missing": 2,
+      "Not applicable": 307,
+      "Phase 1": 25,
+      "Phase 2": 33,
+      "Phase 3": 44,
+      "Phase 4": 55
+    },
+    {
+      "year": 2016,
+      "Early phase 1": 3,
+      "Missing": 2,
+      "Not applicable": 318,
+      "Phase 1": 23,
+      "Phase 2": 35,
+      "Phase 3": 25,
+      "Phase 4": 67
+    },
+    {
+      "year": 2017,
+      "Early phase 1": 5,
+      "Missing": 0,
+      "Not applicable": 380,
+      "Phase 1": 20,
+      "Phase 2": 35,
+      "Phase 3": 24,
+      "Phase 4": 59
+    },
+    {
+      "year": 2018,
+      "Early phase 1": 2,
+      "Missing": 1,
+      "Not applicable": 423,
+      "Phase 1": 24,
+      "Phase 2": 44,
+      "Phase 3": 23,
+      "Phase 4": 41
+    },
+    {
+      "year": 2019,
+      "Early phase 1": 7,
+      "Missing": 0,
+      "Not applicable": 480,
+      "Phase 1": 22,
+      "Phase 2": 34,
+      "Phase 3": 17,
+      "Phase 4": 43
+    },
+    {
+      "year": 2020,
+      "Early phase 1": 4,
+      "Missing": 0,
+      "Not applicable": 440,
+      "Phase 1": 23,
+      "Phase 2": 37,
+      "Phase 3": 25,
+      "Phase 4": 42
+    },
+    {
+      "year": 2021,
+      "Early phase 1": 10,
+      "Missing": 0,
+      "Not applicable": 561,
+      "Phase 1": 30,
+      "Phase 2": 39,
+      "Phase 3": 32,
+      "Phase 4": 48
+    },
+    {
+      "year": 2022,
+      "Early phase 1": 3,
+      "Missing": 1,
+      "Not applicable": 625,
+      "Phase 1": 25,
+      "Phase 2": 31,
+      "Phase 3": 22,
+      "Phase 4": 43
+    },
+    {
+      "year": 2023,
+      "Early phase 1": 12,
+      "Missing": 0,
+      "Not applicable": 606,
+      "Phase 1": 20,
+      "Phase 2": 30,
+      "Phase 3": 17,
+      "Phase 4": 41
+    },
+    {
+      "year": 2024,
+      "Early phase 1": 4,
+      "Missing": 0,
+      "Not applicable": 574,
+      "Phase 1": 26,
+      "Phase 2": 27,
+      "Phase 3": 29,
+      "Phase 4": 51
+    },
+    {
+      "year": 2025,
+      "Early phase 1": 7,
+      "Missing": 1,
+      "Not applicable": 675,
+      "Phase 1": 22,
+      "Phase 2": 42,
+      "Phase 3": 29,
+      "Phase 4": 42
+    },
+    {
+      "year": 2026,
+      "Early phase 1": 14,
+      "Missing": 0,
+      "Not applicable": 692,
+      "Phase 1": 22,
+      "Phase 2": 35,
+      "Phase 3": 31,
+      "Phase 4": 41
+    }
+  ],
+  "phase_counts": {
+    "Not applicable": 7685,
+    "Phase 4": 1117,
+    "Phase 2": 796,
+    "Phase 3": 746,
+    "Phase 1": 480,
+    "Early phase 1": 96,
+    "Missing": 8
+  },
+  "sponsor_counts": {
+    "Academic / other": 8314,
+    "Industry": 2132,
+    "Unknown": 278,
+    "Federal": 146,
+    "Network": 33,
+    "Academic / NIH": 25
+  },
+  "condition_group_counts": {
+    "Joint": 6132,
+    "Spine": 3643,
+    "Other": 1153
+  },
+  "status_counts": {
+    "COMPLETED": 6224,
+    "UNKNOWN": 1777,
+    "RECRUITING": 1001,
+    "TERMINATED": 582,
+    "NOT_YET_RECRUITING": 506,
+    "ACTIVE_NOT_RECRUITING": 365,
+    "WITHDRAWN": 334,
+    "ENROLLING_BY_INVITATION": 108,
+    "SUSPENDED": 31
+  },
+  "country_counts": [
+    {
+      "country": "United States",
+      "n": 3055
+    },
+    {
+      "country": "Turkey (T\u00fcrkiye)",
+      "n": 797
+    },
+    {
+      "country": "Canada",
+      "n": 573
+    },
+    {
+      "country": "Pakistan",
+      "n": 448
+    },
+    {
+      "country": "France",
+      "n": 395
+    },
+    {
+      "country": "China",
+      "n": 395
+    },
+    {
+      "country": "Spain",
+      "n": 392
+    },
+    {
+      "country": "Denmark",
+      "n": 353
+    },
+    {
+      "country": "Egypt",
+      "n": 335
+    },
+    {
+      "country": "South Korea",
+      "n": 315
+    },
+    {
+      "country": "United Kingdom",
+      "n": 314
+    },
+    {
+      "country": "Italy",
+      "n": 283
+    },
+    {
+      "country": "Germany",
+      "n": 280
+    },
+    {
+      "country": "Brazil",
+      "n": 279
+    },
+    {
+      "country": "Poland",
+      "n": 232
+    },
+    {
+      "country": "Belgium",
+      "n": 214
+    },
+    {
+      "country": "Taiwan",
+      "n": 210
+    },
+    {
+      "country": "Sweden",
+      "n": 186
+    },
+    {
+      "country": "Netherlands",
+      "n": 163
+    },
+    {
+      "country": "Australia",
+      "n": 143
+    },
+    {
+      "country": "Norway",
+      "n": 143
+    },
+    {
+      "country": "Switzerland",
+      "n": 131
+    },
+    {
+      "country": "Thailand",
+      "n": 124
+    },
+    {
+      "country": "Israel",
+      "n": 108
+    },
+    {
+      "country": "Czechia",
+      "n": 86
+    }
+  ],
+  "country_total": 107,
+  "enrollment": {
+    "median": 65.0,
+    "p25": 40.0,
+    "p75": 126.0,
+    "n_missing": 38
+  }
+}

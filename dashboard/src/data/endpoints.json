@@ -1,0 +1,457 @@
+{
+  "class_counts": [
+    {
+      "class": "PRO",
+      "n": 36539
+    },
+    {
+      "class": "Other",
+      "n": 20292
+    },
+    {
+      "class": "PerfO",
+      "n": 5585
+    },
+    {
+      "class": "Safety",
+      "n": 3496
+    },
+    {
+      "class": "Imaging",
+      "n": 3206
+    },
+    {
+      "class": "Biomarker",
+      "n": 2551
+    },
+    {
+      "class": "Survival",
+      "n": 1219
+    },
+    {
+      "class": "ClinRO",
+      "n": 789
+    },
+    {
+      "class": "Composite",
+      "n": 171
+    }
+  ],
+  "class_role": [
+    {
+      "class": "Biomarker",
+      "primary": 703,
+      "secondary": 1848
+    },
+    {
+      "class": "ClinRO",
+      "primary": 252,
+      "secondary": 537
+    },
+    {
+      "class": "Composite",
+      "primary": 85,
+      "secondary": 86
+    },
+    {
+      "class": "Imaging",
+      "primary": 1086,
+      "secondary": 2120
+    },
+    {
+      "class": "Other",
+      "primary": 5779,
+      "secondary": 14513
+    },
+    {
+      "class": "PRO",
+      "primary": 11591,
+      "secondary": 24948
+    },
+    {
+      "class": "PerfO",
+      "primary": 1773,
+      "secondary": 3812
+    },
+    {
+      "class": "Safety",
+      "primary": 1195,
+      "secondary": 2301
+    },
+    {
+      "class": "Survival",
+      "primary": 288,
+      "secondary": 931
+    }
+  ],
+  "pro_by_group": [
+    {
+      "condition_group": "Joint",
+      "role": "primary",
+      "is_pro": 0.47
+    },
+    {
+      "condition_group": "Joint",
+      "role": "secondary",
+      "is_pro": 0.445
+    },
+    {
+      "condition_group": "Other",
+      "role": "primary",
+      "is_pro": 0.451
+    },
+    {
+      "condition_group": "Other",
+      "role": "secondary",
+      "is_pro": 0.376
+    },
+    {
+      "condition_group": "Spine",
+      "role": "primary",
+      "is_pro": 0.585
+    },
+    {
+      "condition_group": "Spine",
+      "role": "secondary",
+      "is_pro": 0.603
+    }
+  ],
+  "pro_by_year": [
+    {
+      "year": 2000,
+      "share": 0.5666666666666667,
+      "n": 60
+    },
+    {
+      "year": 2001,
+      "share": 0.42857142857142855,
+      "n": 42
+    },
+    {
+      "year": 2002,
+      "share": 0.3392857142857143,
+      "n": 112
+    },
+    {
+      "year": 2003,
+      "share": 0.6068965517241379,
+      "n": 145
+    },
+    {
+      "year": 2004,
+      "share": 0.46808510638297873,
+      "n": 188
+    },
+    {
+      "year": 2005,
+      "share": 0.4166666666666667,
+      "n": 204
+    },
+    {
+      "year": 2006,
+      "share": 0.4383561643835616,
+      "n": 365
+    },
+    {
+      "year": 2007,
+      "share": 0.4864864864864865,
+      "n": 333
+    },
+    {
+      "year": 2008,
+      "share": 0.5802139037433155,
+      "n": 374
+    },
+    {
+      "year": 2009,
+      "share": 0.5145413870246085,
+      "n": 447
+    },
+    {
+      "year": 2010,
+      "share": 0.47393364928909953,
+      "n": 422
+    },
+    {
+      "year": 2011,
+      "share": 0.5487528344671202,
+      "n": 441
+    },
+    {
+      "year": 2012,
+      "share": 0.494,
+      "n": 500
+    },
+    {
+      "year": 2013,
+      "share": 0.5089928057553957,
+      "n": 556
+    },
+    {
+      "year": 2014,
+      "share": 0.5086705202312138,
+      "n": 692
+    },
+    {
+      "year": 2015,
+      "share": 0.4782608695652174,
+      "n": 782
+    },
+    {
+      "year": 2016,
+      "share": 0.4834070796460177,
+      "n": 904
+    },
+    {
+      "year": 2017,
+      "share": 0.466789667896679,
+      "n": 1084
+    },
+    {
+      "year": 2018,
+      "share": 0.5377283558379666,
+      "n": 1259
+    },
+    {
+      "year": 2019,
+      "share": 0.5194610778443114,
+      "n": 1336
+    },
+    {
+      "year": 2020,
+      "share": 0.4727272727272727,
+      "n": 1485
+    },
+    {
+      "year": 2021,
+      "share": 0.513595166163142,
+      "n": 1986
+    },
+    {
+      "year": 2022,
+      "share": 0.5571428571428572,
+      "n": 1890
+    },
+    {
+      "year": 2023,
+      "share": 0.49457593688362916,
+      "n": 2028
+    },
+    {
+      "year": 2024,
+      "share": 0.5298993487270575,
+      "n": 1689
+    },
+    {
+      "year": 2025,
+      "share": 0.538021726700972,
+      "n": 1749
+    },
+    {
+      "year": 2026,
+      "share": 0.5032757593805837,
+      "n": 1679
+    }
+  ],
+  "instruments": [
+    {
+      "instrument": "VAS",
+      "n": 1690
+    },
+    {
+      "instrument": "WOMAC",
+      "n": 1026
+    },
+    {
+      "instrument": "ODI",
+      "n": 829
+    },
+    {
+      "instrument": "NRS",
+      "n": 597
+    },
+    {
+      "instrument": "KOOS",
+      "n": 362
+    },
+    {
+      "instrument": "PROMIS",
+      "n": 109
+    },
+    {
+      "instrument": "SF-36",
+      "n": 107
+    },
+    {
+      "instrument": "EQ-5D",
+      "n": 95
+    },
+    {
+      "instrument": "HOOS",
+      "n": 62
+    },
+    {
+      "instrument": "SF-12",
+      "n": 32
+    },
+    {
+      "instrument": "COMI",
+      "n": 7
+    }
+  ],
+  "cooccurrence": [
+    {
+      "source": "Other",
+      "target": "PRO",
+      "n": 1109
+    },
+    {
+      "source": "PRO",
+      "target": "PerfO",
+      "n": 582
+    },
+    {
+      "source": "Other",
+      "target": "PerfO",
+      "n": 379
+    },
+    {
+      "source": "Imaging",
+      "target": "PRO",
+      "n": 227
+    },
+    {
+      "source": "PRO",
+      "target": "Safety",
+      "n": 227
+    },
+    {
+      "source": "Other",
+      "target": "Safety",
+      "n": 187
+    },
+    {
+      "source": "Imaging",
+      "target": "Other",
+      "n": 167
+    },
+    {
+      "source": "Biomarker",
+      "target": "Other",
+      "n": 102
+    },
+    {
+      "source": "Biomarker",
+      "target": "PRO",
+      "n": 84
+    },
+    {
+      "source": "ClinRO",
+      "target": "PRO",
+      "n": 70
+    },
+    {
+      "source": "ClinRO",
+      "target": "Other",
+      "n": 69
+    },
+    {
+      "source": "Imaging",
+      "target": "PerfO",
+      "n": 60
+    },
+    {
+      "source": "Biomarker",
+      "target": "Safety",
+      "n": 60
+    },
+    {
+      "source": "Other",
+      "target": "Survival",
+      "n": 48
+    },
+    {
+      "source": "PRO",
+      "target": "Survival",
+      "n": 44
+    },
+    {
+      "source": "Imaging",
+      "target": "Safety",
+      "n": 43
+    },
+    {
+      "source": "Biomarker",
+      "target": "PerfO",
+      "n": 33
+    },
+    {
+      "source": "ClinRO",
+      "target": "Safety",
+      "n": 32
+    },
+    {
+      "source": "Safety",
+      "target": "Survival",
+      "n": 27
+    },
+    {
+      "source": "Biomarker",
+      "target": "Imaging",
+      "n": 24
+    },
+    {
+      "source": "Biomarker",
+      "target": "ClinRO",
+      "n": 24
+    },
+    {
+      "source": "PerfO",
+      "target": "Safety",
+      "n": 21
+    },
+    {
+      "source": "ClinRO",
+      "target": "Imaging",
+      "n": 18
+    },
+    {
+      "source": "ClinRO",
+      "target": "PerfO",
+      "n": 15
+    },
+    {
+      "source": "Composite",
+      "target": "PRO",
+      "n": 14
+    },
+    {
+      "source": "Composite",
+      "target": "Other",
+      "n": 12
+    },
+    {
+      "source": "Imaging",
+      "target": "Survival",
+      "n": 11
+    },
+    {
+      "source": "PerfO",
+      "target": "Survival",
+      "n": 9
+    },
+    {
+      "source": "Biomarker",
+      "target": "Survival",
+      "n": 8
+    },
+    {
+      "source": "ClinRO",
+      "target": "Survival",
+      "n": 5
+    }
+  ],
+  "total_outcomes": 73848,
+  "primary_outcomes": 22752,
+  "secondary_outcomes": 51096
+}

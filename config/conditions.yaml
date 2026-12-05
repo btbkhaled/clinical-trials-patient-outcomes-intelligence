@@ -1,0 +1,45 @@
+conditions:
+  - id: low_back_pain
+    label: Low back pain
+    query: low back pain
+    group: spine
+  - id: spinal_stenosis
+    label: Spinal stenosis
+    query: spinal stenosis
+    group: spine
+  - id: lumbar_fusion
+    label: Lumbar fusion
+    query: lumbar fusion
+    group: spine
+  - id: lumbar_disc_herniation
+    label: Lumbar disc herniation
+    query: lumbar disc herniation
+    group: spine
+  - id: degenerative_disc_disease
+    label: Degenerative disc disease
+    query: degenerative disc disease
+    group: spine
+  - id: osteoarthritis
+    label: Osteoarthritis
+    query: osteoarthritis
+    group: joint
+  - id: knee_arthroplasty
+    label: Knee arthroplasty
+    query: knee arthroplasty
+    group: joint
+  - id: hip_arthroplasty
+    label: Hip arthroplasty
+    query: hip arthroplasty
+    group: joint
+
+filters:
+  study_type: INTERVENTIONAL
+  start_date_min: "2000-01-01"
+  start_date_max: "2026-12-31"
+
+api:
+  base_url: https://clinicaltrials.gov/api/v2/studies
+  page_size: 200
+  request_timeout_seconds: 60
+  max_retries: 5
+  min_interval_seconds: 0.15

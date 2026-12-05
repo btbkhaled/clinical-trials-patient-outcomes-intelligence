@@ -1,0 +1,16 @@
+instrument,cohort,visit_months,mean,sd,n,source,doi_or_url,tier,note
+COMI,SYN-SPINE-01,0,8.03,1.53,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,Primary decompression baseline
+COMI,SYN-SPINE-01,3,4.76,,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,Mean follow-up
+COMI,SYN-SPINE-01,12,4.69,,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,Mean follow-up
+COMI,SYN-SPINE-01,24,4.61,,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,Mean follow-up
+COMI-MCID,SYN-SPINE-01,24,2.00,,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,"MCID = 2-point decrease; 61% early, 15% late, 24% non-response"
+PROMIS_PF,SYN-SPINE-01,0,34.0,6.0,144,Turcotte et al. Int J Spine Surg 2025,https://www.ijssurgery.com/content/early/2025/04/23/8755,anchored,Lumbar fusion/decompression baseline
+PROMIS_PF,SYN-SPINE-01,24,43.0,7.0,144,Turcotte et al. Int J Spine Surg 2025,https://www.ijssurgery.com/content/early/2025/04/23/8755,anchored,24-month follow-up
+PROMIS_PF-MCID,SYN-SPINE-01,24,5.0,,144,Turcotte et al. Int J Spine Surg 2025,https://www.ijssurgery.com/content/early/2025/04/23/8755,anchored,5-point T-score improvement
+EQ5D_INDEX,SYN-SPINE-01,0,0.36,0.29,228,Jansson et al. J Bone Joint Surg Br 2009,https://doi.org/10.1302/0301-620X.91B2.21119,anchored,Lumbar spinal stenosis surgery baseline
+EQ5D_INDEX,SYN-SPINE-01,12,0.64,0.27,228,Jansson et al. J Bone Joint Surg Br 2009,https://doi.org/10.1302/0301-620X.91B2.21119,anchored,One-year follow-up
+EQ_VAS,SYN-SPINE-01,0,50.0,20.0,,Literature-informed assumption,,assumed,Assumed baseline for calibration only
+EQ_VAS,SYN-SPINE-01,12,65.0,20.0,,Literature-informed assumption,,assumed,Assumed 12-month mean
+PAIN_NRS,SYN-SPINE-01,0,6.6,2.66,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,Back pain VAS/NRS baseline
+PAIN_NRS,SYN-SPINE-01,12,4.36,,2699,Sunderland et al. Global Spine J 2021,https://doi.org/10.1177/2192568219896541,anchored,Back pain improvement 2.24 points
+SATISFACTION,SYN-SPINE-01,12,4.0,1.0,,Literature-informed assumption,,assumed,Assumed satisfaction mean

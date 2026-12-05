@@ -1,0 +1,77 @@
+{
+  "snapshot_date": "2026-12-05",
+  "headline": "From registry evidence to patient trajectories",
+  "subhead": "A clinical evidence workspace for trial design, endpoint choice and patient-reported outcomes.",
+  "total_trials": 10928,
+  "total_outcomes": 73848,
+  "with_results": 1502,
+  "has_results_share": 0.1374450951683748,
+  "median_enrollment": 65.0,
+  "year_min": 2000,
+  "year_max": 2026,
+  "phase_counts": {
+    "Not applicable": 7685,
+    "Phase 4": 1117,
+    "Phase 2": 796,
+    "Phase 3": 746,
+    "Phase 1": 480,
+    "Early phase 1": 96,
+    "Missing": 8
+  },
+  "condition_group_counts": {
+    "Joint": 6132,
+    "Spine": 3643,
+    "Other": 1153
+  },
+  "sponsor_counts": {
+    "Academic / other": 8314,
+    "Industry": 2132,
+    "Unknown": 278,
+    "Federal": 146,
+    "Network": 33,
+    "Academic / NIH": 25
+  },
+  "prom_patients": 2800,
+  "prom_observations": 96000,
+  "prom_missing_12m": 0.22016666666666662,
+  "endpoint_macro_f1": 0.7716054150910493,
+  "endpoint_accuracy": 0.8703703703703703,
+  "responder_auroc": 0.8739246021936903,
+  "responder_brier": 0.12781693071340353,
+  "missing_scenarios": 24,
+  "missing_replications": 200,
+  "evidence_tiers": [
+    {
+      "id": "registry",
+      "label": "REAL \u00b7 registry",
+      "description": "ClinicalTrials.gov API v2 snapshot, public trial metadata and outcome text."
+    },
+    {
+      "id": "literature",
+      "label": "REAL \u00b7 literature",
+      "description": "Published aggregate PROM summaries used as calibration anchors; no individual patient data."
+    },
+    {
+      "id": "synthetic",
+      "label": "SYNTHETIC",
+      "description": "Versioned synthetic longitudinal cohort generated from a documented DGP."
+    },
+    {
+      "id": "illustrative",
+      "label": "ILLUSTRATIVE",
+      "description": "Scenario calculations and dashboard demonstrations, not clinical evidence."
+    }
+  ],
+  "what_this_is": [
+    "A reproducible registry snapshot and trial-design analysis.",
+    "A transparent endpoint taxonomy and browser-side classifier.",
+    "A calibrated synthetic PROM cohort with longitudinal and missing-data methods.",
+    "A responder calculator with calibration and uncertainty notes."
+  ],
+  "what_this_is_not": [
+    "Not real patient data, not employer or hospital data, not PHI.",
+    "Not a meta-analysis or a causal treatment-effect estimate.",
+    "Not a validated clinical prediction model or medical device.",
+    "Not medical advice or a regulatory submission."
+  ]
+}

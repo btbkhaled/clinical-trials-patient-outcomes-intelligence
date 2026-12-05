@@ -1,0 +1,9 @@
+FROM python:3.12-slim
+WORKDIR /app
+COPY pyproject.toml uv.lock README.md ./
+COPY src ./src
+COPY dashboard/src/data ./dashboard/src/data
+COPY config ./config
+RUN pip install --no-cache-dir uv && uv sync --extra api --no-dev
+EXPOSE 8000
+CMD ["uv", "run", "uvicorn", "clinical_intel.api.main:app", "--host", "0.0.0.0", "--port", "8000"]

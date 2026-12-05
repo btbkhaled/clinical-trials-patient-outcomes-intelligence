@@ -1,0 +1,412 @@
+# Endpoint taxonomy for ClinicalTrials.gov outcome measures.
+# The rules are deliberately explicit and auditable. The supervised model is a
+# second opinion, not a replacement for the coding guide.
+
+classes:
+  - id: PRO
+    label: Patient-reported outcome
+    definition: Outcome reported directly by the patient (questionnaire, diary, ePRO, rating scale).
+  - id: ClinRO
+    label: Clinician-reported outcome
+    definition: Outcome assessed and reported by a clinician or trained rater.
+  - id: ObsRO
+    label: Observer-reported outcome
+    definition: Outcome reported by a parent, caregiver or other non-clinician observer.
+  - id: PerfO
+    label: Performance outcome
+    definition: Standardised task or physical measurement performed by the patient.
+  - id: Survival
+    label: Time-to-event / survival
+    definition: Time to an event, survival, revision, readmission or other censored outcome.
+  - id: Biomarker
+    label: Biomarker / laboratory
+    definition: Blood, serum, tissue, pharmacokinetic or other laboratory measurement.
+  - id: Imaging
+    label: Imaging
+    definition: MRI, CT, radiograph, ultrasound or other imaging endpoint.
+  - id: Safety
+    label: Safety / adverse events
+    definition: Adverse events, complications, infections, transfusions or harms.
+  - id: Composite
+    label: Composite endpoint
+    definition: Pre-specified combination of outcomes or responder index.
+  - id: Other
+    label: Other / administrative
+    definition: Resource use, cost, adherence, process or unclassifiable outcome.
+
+keywords:
+  PRO:
+    strong:
+      - promis
+      - eq-5d
+      - eq5d
+      - euroqol
+      - comi
+      - oswestry
+      - odi
+      - womac
+      - koos
+      - hoos
+      - sf-36
+      - sf36
+      - sf-12
+      - sf12
+      - patient-reported
+      - patient reported
+      - self-reported
+      - self reported
+      - questionnaire
+      - patient diary
+      - epro
+      - proms
+      - vas pain
+      - pain vas
+      - visual analogue scale
+      - visual analog scale
+      - numeric rating scale
+      - nrs
+      - pain intensity
+      - pain score
+      - pain relief
+      - satisfaction
+      - quality of life
+      - health status
+      - global impression
+      - pgic
+      - patient global
+      - symptom severity
+      - disability
+      - function score
+      - functional status
+      - return to work
+      - work status
+      - sleep disturbance
+      - fatigue
+      - anxiety
+      - depression
+      - catastrophizing
+      - lysholm
+      - patient activation measure
+      - patient reported experience
+      - patient-reported experience
+      - prem
+      - balance confidence
+      - socket comfort
+      - activity level
+      - fear of movement
+      - kinesiophobia
+      - sleep evaluation
+      - psqi
+      - ffbh
+    weak:
+      - pain
+      - function
+      - stiffness
+      - wellbeing
+      - well-being
+      - activities of daily living
+      - adl
+      - mobility
+      - social function
+      - physical function
+      - mental health
+  ClinRO:
+    strong:
+      - clinician-reported
+      - clinician reported
+      - physician-reported
+      - investigator-reported
+      - assessed by clinician
+      - assessed by investigator
+      - neurological examination
+      - neurologic examination
+      - asia score
+      - asia impairment
+      - nurick
+      - modified rankin
+      - harris hip score
+      - constant-murley
+      - constant murley
+      - japanese orthopaedic association
+      - joa score
+      - asa grade
+      - asa score
+      - frankel grade
+      - muscle power
+      - muscle strength grade
+      - reflex
+      - sensory level
+      - motor level
+      - clinical assessment
+      - blood pressure
+      - vital signs
+      - block assessment
+  ObsRO:
+    strong:
+      - parent-reported
+      - parent reported
+      - caregiver-reported
+      - caregiver reported
+      - proxy-reported
+      - proxy reported
+      - observer-reported
+      - observer reported
+      - parent proxy
+      - caregiver proxy
+  PerfO:
+    strong:
+      - six-minute walk
+      - 6-minute walk
+      - 6 minute walk
+      - timed up and go
+      - tug test
+      - gait speed
+      - walking speed
+      - grip strength
+      - handgrip
+      - dynamometry
+      - chair stand
+      - stair climb
+      - balance test
+      - range of motion
+      - rom
+      - muscle strength
+      - isometric strength
+      - peak torque
+      - pressure pain threshold
+      - algometry
+      - spirometry
+      - fev1
+      - forced expiratory
+      - physical performance
+      - performance-based
+      - performance based
+      - 10-meter walk
+      - 10 meter walk
+      - muscle power
+      - muscle activity
+      - emg
+      - electromyography
+      - gait analysis
+      - gait success
+      - kinematics
+      - joint moment
+      - range of movement
+      - activity monitor
+      - visual acuity
+      - met level
+      - exercise capacity
+      - stair climbing
+      - chair stand
+  Survival:
+    strong:
+      - time to
+      - survival
+      - mortality
+      - death
+      - died
+      - reoperation
+      - revision
+      - readmission
+      - event-free
+      - event free
+      - progression-free
+      - progression free
+      - disease-free
+      - disease free
+      - hazard ratio
+      - cumulative incidence
+      - time-to-event
+      - time to event
+      - failure rate
+      - implant survivorship
+      - mobilisation time
+      - mobilization time
+  Biomarker:
+    strong:
+      - serum
+      - plasma
+      - urine
+      - cerebrospinal
+      - crp
+      - c-reactive protein
+      - interleukin
+      - cytokine
+      - biomarker
+      - hemoglobin
+      - haematocrit
+      - hematocrit
+      - hba1c
+      - glucose
+      - creatinine
+      - pharmacokinetic
+      - pharmacodynamic
+      - auc
+      - cmax
+      - concentration
+      - laboratory
+      - lab value
+      - enzyme
+      - antibody
+      - cell count
+      - erythrocyte
+      - haematological
+      - hematological
+      - t cell count
+      - nlr
+      - neutrophil
+      - mrna
+      - mirna
+      - alkaline phosphatase
+      - renal function
+      - urea
+      - electrolytes
+      - blood sample
+      - plasma concentration
+  Imaging:
+    strong:
+      - mri
+      - magnetic resonance
+      - ct scan
+      - computed tomography
+      - radiograph
+      - x-ray
+      - xray
+      - ultrasound
+      - sonography
+      - imaging
+      - disc height
+      - fusion rate
+      - bone density
+      - dexa
+      - implant position
+      - screw position
+      - pedicle screw
+      - cobb angle
+      - sagittal alignment
+      - mri grade
+      - pfirrmann
+      - modic
+      - elastography
+      - elasticity
+      - body composition
+      - adipose tissue
+      - cartilage thickness
+      - disc hydration
+      - bone density
+      - fusion
+      - implant position
+      - pedicle screw
+      - kellgren
+      - pfirrmann
+      - hka
+      - joint space width
+      - muscle atrophy
+      - cross-sectional area
+      - csa
+      - radiographic
+  Safety:
+    strong:
+      - adverse event
+      - adverse events
+      - serious adverse
+      - complication
+      - complications
+      - infection
+      - surgical site infection
+      - dural tear
+      - nerve injury
+      - blood loss
+      - transfusion
+      - thromboembolism
+      - deep vein thrombosis
+      - pulmonary embolism
+      - mortality rate
+      - safety
+      - tolerability
+      - toxicity
+      - implant failure
+      - hardware failure
+      - dysphagia
+      - hoarseness
+      - blood loss
+      - transfusion
+      - vte
+      - venous thromboembolism
+      - surgical site infection
+      - arthropathy
+      - hematoma
+      - reherniation
+  Composite:
+    strong:
+      - composite
+      - composite endpoint
+      - composite outcome
+      - mace
+      - major adverse
+      - responder index
+      - treatment success
+      - clinical success
+      - overall success
+      - binary success
+  Other:
+    strong:
+      - cost
+      - costs
+      - resource use
+      - healthcare utilization
+      - length of stay
+      - hospital stay
+      - fluoroscopy time
+      - opioid consumption
+      - analgesic use
+      - rescue analgesia
+      - health systems usage
+      - adherence
+      - compliance
+      - dropout
+      - recruitment
+      - feasibility
+      - usability
+      - satisfaction with care
+      - work productivity
+      - absenteeism
+      - presenteeism
+      - open ended
+      - qualitative
+
+exclusions:
+  PRO:
+    - pain medication
+    - opioid
+    - analgesic use
+    - pain relief medication
+    - painkiller
+    - medication adherence
+    - drug compliance
+  PerfO:
+    - patient-reported
+    - questionnaire
+  Survival:
+    - overall survival rate at baseline
+  Safety:
+    - no adverse event
+    - without adverse event
+    - adverse event-free
+
+negation:
+  triggers:
+    - "no"
+    - not
+    - without
+    - absence of
+    - free of
+    - negative for
+  window: 4
+
+scoring:
+  strong_weight: 3.0
+  weak_weight: 1.0
+  class_prior_boost: 0.15
+  abstain_below: 1.0
+  confidence_temperature: 1.0

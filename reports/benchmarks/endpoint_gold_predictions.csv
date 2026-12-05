@@ -1,0 +1,271 @@
+nct_id,role,measure,gold_label,predicted_label,confidence
+NCT06124482,secondary,Revision rate evaluation,Survival,Survival,0.989
+NCT02176460,secondary,"change in synovial fluid Interleukin-18, Interleukin-1β, or tumor necrosis factor -α",Biomarker,Biomarker,0.9073
+NCT05144191,primary,Harris Hip Score (HHS),ClinRO,ClinRO,0.9985
+NCT06859645,secondary,30-Second Chair Stand Test,PerfO,PerfO,0.9549
+NCT00733902,secondary,"Change From Baseline in Patient Global Assessment (PGA) of Osteoarthritis at Week 2, 4, 8, 12, 24: Baseline Observation Carried Forward (BOCF)",PRO,PRO,0.4757
+NCT02006251,secondary,Difference Between Planned and Actual Values of Version,Imaging,Other,0.7345
+NCT02246335,secondary,Harris hip score,ClinRO,ClinRO,0.9996
+NCT05669898,secondary,Rehabilitation physiotherapy: knee muscle strength,PerfO,PerfO,0.9863
+NCT05690178,primary,EMG - MVC for left multifidus muscle (POST),PerfO,PerfO,0.9562
+NCT05207605,secondary,ROM lumber spine (extension),PerfO,PerfO,0.9915
+NCT02281877,secondary,Changes in neural cell adhesion molecule (NCAM) concentration,Biomarker,Biomarker,0.9361
+NCT03567187,secondary,FAOS - PAIN,PRO,PRO,0.9892
+NCT07104097,secondary,complications,Safety,Safety,0.9982
+NCT05439343,secondary,Knee muscle power,PerfO,PerfO,0.7565
+NCT04730557,primary,Change from baseline in cartilage strain/thickness at 3 and 6 months,Imaging,Imaging,0.9748
+NCT03483090,secondary,Incidence of SAEs and adverse events (AEs),Safety,Safety,0.9893
+NCT03954860,primary,Circumference of shank Postoperative Day Five,Other,Safety,0.9912
+NCT04139161,primary,Knee Abduction Moment - Gait,PerfO,Other,0.811
+NCT05651009,secondary,HKA,Imaging,Imaging,0.9944
+NCT02422251,primary,Knee kinematics,PerfO,PerfO,1.0
+NCT01352247,secondary,Range of Motion and Function,PerfO,PerfO,0.9916
+NCT02579174,secondary,Tibial Varus Deformity,Imaging,Imaging,0.8577
+NCT00960206,secondary,Harris Hip Score,ClinRO,ClinRO,0.9573
+NCT04407338,secondary,The rate of re-intervention on the instrumented level or adjacent level during the study,Survival,Survival,0.9104
+NCT02920866,secondary,Patient Activation Measure (PAM),PRO,PRO,0.4249
+NCT03974932,secondary,Median Time to First Ambulation Postsurgery.,Survival,Survival,0.9743
+NCT00927056,primary,Physical activity monitor,PerfO,PerfO,0.9476
+NCT01798472,primary,Harris Hip Score,ClinRO,ClinRO,0.9986
+NCT07134283,primary,Thigh Circumference Measurement,Other,Other,0.9085
+NCT04941729,primary,Number of Participants With Excellent or Good Harris Hip Score (HHS) at 12 Months,ClinRO,ClinRO,0.9886
+NCT03809520,primary,Changes in the Ankle Joint Space Width Between Baseline and Final Follow-up,Imaging,Imaging,0.9914
+NCT02429713,secondary,Postoperative blood loss measured by drainage volume,Safety,Safety,0.9829
+NCT04821102,secondary,Kellgren-Lawrence grade,Imaging,Imaging,0.9978
+NCT05144191,secondary,Survival Rate,Survival,Survival,0.9543
+NCT04515953,primary,Cmax,Biomarker,Biomarker,0.9965
+NCT06857123,secondary,Safety of interventions,Safety,Safety,0.9997
+NCT00371683,primary,Event Rate of the Composite of Adjudicated Venous Thromboembolism (VTE) Events and All-Cause Death With Onset During the Intended Treatment Period - Primary Subjects,Composite,Safety,0.5835
+NCT05752461,secondary,"Incidence of composite endpoint consisting of asymptomatic DVT as detected by mandatory bilateral CT venography, confirmed symptomatic DVT, non-fatal PE and all-cause death（Secondary efficacy endpoint）",Composite,Composite,0.9954
+NCT04266236,secondary,Incidence of block related adverse events,Safety,Safety,0.9994
+NCT04589572,primary,concentration of Alkaline phosphatase,Biomarker,Biomarker,0.9977
+NCT02085707,secondary,Mortality,Survival,Survival,0.998
+NCT04290078,secondary,Number of Adverse Events,Safety,Safety,0.8701
+NCT04951661,secondary,Open Ended Questions,Other,Other,0.869
+NCT07214311,secondary,Concentration of PLG0206 in Irrigation Solution,Biomarker,Biomarker,0.9341
+NCT06510413,secondary,Tmax of loxoprofen and its trans-OH,Biomarker,Biomarker,0.9324
+NCT03744065,secondary,Block assessment at 3 hours,ClinRO,ClinRO,0.9414
+NCT07437469,secondary,Postoperative Vital Signs Blood Pressure,ClinRO,ClinRO,0.9999
+NCT06099860,primary,Functional disability,PRO,PRO,0.9998
+NCT03898089,secondary,Walking Speed Assessment,PerfO,PerfO,0.9959
+NCT07658950,secondary,Changes in renal function parameters,Biomarker,Biomarker,0.9452
+NCT03393481,secondary,Number of patients with composite bleeding,Composite,Composite,0.9999
+NCT03457051,secondary,Clinical Measures,Other,ClinRO,0.8051
+NCT04475770,primary,muscle stiffness,Imaging,Imaging,0.9999
+NCT06442319,primary,Pain and cartilage volume,Other,Imaging,0.9857
+NCT06180889,secondary,Incidence of composite endpoint of major and clinically relevant non-major bleeding,Composite,Composite,0.9996
+NCT07612982,secondary,Fluoroscopy Time,Other,Survival,0.9625
+NCT03880344,secondary,Gait Speed,PerfO,PerfO,0.9981
+NCT00243295,primary,Feasibility of injecting rhBMP-2/CPM using high tibial osteotomy as a surgical model for pharmacodynamic studies,Other,Biomarker,0.4603
+NCT04388332,primary,Time to the presence of fusion,Survival,Survival,0.8881
+NCT05391828,primary,Forgotten Joint Score (FJS),PRO,PRO,0.7664
+NCT06864390,primary,Numeric rating scale,PRO,PRO,0.9784
+NCT06101355,primary,Flexion Range of Motion of the Knee,PerfO,PerfO,0.9986
+NCT03738306,secondary,Trunk Range of movement,PerfO,PerfO,0.7867
+NCT01986946,secondary,Length of Hospital Stay,Other,Other,0.9792
+NCT01264588,secondary,Range of motion,PerfO,PerfO,0.9959
+NCT00715143,primary,Harris Hip Score,ClinRO,ClinRO,0.972
+NCT00937170,primary,Evidence of improved pain relief and function,PRO,PRO,0.9723
+NCT07181421,primary,Knee Range of Motion,PerfO,PerfO,0.9999
+NCT05144126,primary,index segment revision,Survival,Survival,0.9264
+NCT03102788,primary,Number of treatment responders,Composite,Composite,0.9743
+NCT03285646,secondary,Number of Adjudicated Arthropathy (AA) Events,Safety,Safety,0.8996
+NCT01991288,secondary,Time to First request for rescue analgesia,Survival,Survival,0.9961
+NCT04751942,primary,Change in Range of Motion,PerfO,PerfO,0.9668
+NCT03115359,primary,Composite Pain Severity,Composite,Composite,0.9808
+NCT03840096,secondary,Range of motion,PerfO,PerfO,0.9956
+NCT00175474,primary,length of stay,Other,Other,0.9901
+NCT04918238,primary,Visual analogue scale (VAS),PRO,PRO,0.9816
+NCT01172600,primary,Change in VAS Pain Score From Baseline to Before 2nd Block,PRO,PRO,0.9864
+NCT03986580,primary,Neurological assessment,ClinRO,ClinRO,0.954
+NCT04788719,primary,Kinematics,PerfO,PerfO,0.9628
+NCT02332629,secondary,Change in plasma soluble Thrombomodulin from baseline (before surgery) to 24 hours after surgery,Biomarker,Biomarker,0.9471
+NCT05581563,primary,Lysholm score,PRO,PerfO,0.7237
+NCT01788111,secondary,Lumbar multifidus muscles contractability.,PerfO,ClinRO,0.8257
+NCT03843931,secondary,Change from baseline in the 30 seconds chair stand test,PerfO,PerfO,0.9971
+NCT04192006,secondary,Urea and Electrolytes (U&Es),Biomarker,Biomarker,0.9817
+NCT05940246,secondary,Patient reported experience measures,PRO,Other,0.5553
+NCT06915363,primary,Improvement in the Knee injury and Osteoarthritis Outcome Score (KOOS) to Assess Composite Clinical Success (CCS) effectiveness,Composite,Composite,0.9899
+NCT01913808,secondary,Adverse events,Safety,Safety,0.9998
+NCT00208429,secondary,Change in Baseline to post-operative assessment in clinical outcome using the Harris Hip Score,ClinRO,ClinRO,0.9924
+NCT03744065,secondary,Block assessment at 6 hours,ClinRO,ClinRO,0.9414
+NCT04662632,primary,Composite Endpoint of Overall Success at 90 Days,Composite,Composite,0.997
+NCT06209684,primary,Fusion rate,Imaging,Imaging,0.9998
+NCT00637156,secondary,Gait Success Rate,PerfO,ClinRO,0.8388
+NCT00839241,secondary,Erythrocyte Volume Fraction,Biomarker,Biomarker,0.907
+NCT00667459,secondary,Gait Success Rate,PerfO,ClinRO,0.8388
+NCT00589108,secondary,Knee Society Stair Climbing Score,PerfO,PerfO,0.8388
+NCT03641248,primary,Time to reach Cmax (h),Biomarker,Survival,0.804
+NCT02094066,secondary,erythrocyte transfusion,Safety,Safety,0.9245
+NCT07520708,secondary,Clinical functional assessment on movement.,ClinRO,PerfO,0.5684
+NCT01728246,primary,Time to Discontinuation Because of Rescue Medication,Survival,Survival,0.8702
+NCT01640457,secondary,"MRI-signal (disc height, disc volumetry, signal intensity)",Imaging,Imaging,0.8975
+NCT01936259,secondary,Constant Score Adjusted for Age and Gender,ClinRO,ClinRO,0.8576
+NCT06850155,primary,Muscle atrophy,Imaging,Imaging,0.9952
+NCT06860867,primary,Clinical Composite Success,Composite,Composite,0.9999
+NCT01013389,primary,"Fusion, defined as evidence of bridging trabecular bone present at 1 year as assessed by CT scan as well as a determination of no motion as assessed by plain radiographs.",Imaging,Imaging,0.9956
+NCT03981419,secondary,"Time to a Score of < 18/60 on a Subset of Questions From the WOMAC, Physical Function Subscale",Survival,Survival,0.8557
+NCT01555307,secondary,Activity-specific Balance Confidence Scale,PRO,Other,0.6182
+NCT02928614,secondary,Change in miRNA-454,Biomarker,Biomarker,0.7113
+NCT00663351,primary,Survival of Hip Implant Based on Time Until Revision Required,Survival,Survival,0.9998
+NCT07022132,secondary,Pelvic floor muscle activity,PerfO,PerfO,0.9937
+NCT05010733,secondary,Harris Hip Score,ClinRO,ClinRO,0.9994
+NCT05582356,secondary,Glucose measurement,Biomarker,Biomarker,0.9632
+NCT03676179,secondary,complication,Safety,Safety,0.883
+NCT05560165,secondary,Safety of F-18 sodium fluoride PET/CT guided robotic arm assisted injection of local anesthetic and steroids.,Safety,Safety,0.7304
+NCT06087562,secondary,Rehabilitation process - RANGE OF MOTION - flexion contracture IN THE KNEE JOINT - full extension- 5th day,PerfO,PerfO,0.8736
+NCT04073095,primary,Opioid consumption,Other,Other,0.9726
+NCT07288983,secondary,Time to First Mobilization,Survival,Survival,0.978
+NCT01397552,primary,To Determine if One Medication is Better at Relieving Pain Than the Other.,PRO,ClinRO,0.8114
+NCT03396640,secondary,gait analysis,PerfO,PerfO,0.9896
+NCT05752461,primary,Incidence of composite endpoint of major and clinically relevant non-major bleeding（Primary safety outcome）,Composite,Composite,0.9985
+NCT04012970,secondary,Control Erector Spinae Elasticity Change,Imaging,Imaging,0.9595
+NCT03444493,secondary,Walking speed,PerfO,PerfO,0.9967
+NCT03604354,secondary,Percentage of adverse events in a 4-point verbal scale.,Safety,Safety,0.9009
+NCT01534065,primary,Migration of the bone anchor posteriorly into the epidural space,Imaging,Imaging,0.9998
+NCT06864663,secondary,time to first reported pain and first analgesic request during post-anesthesia care unit stay,Survival,Survival,0.9416
+NCT06661473,primary,Incidence of surgical site infections,Safety,Survival,0.7385
+NCT02686047,secondary,The reported adverse events,Safety,Safety,0.9996
+NCT04217486,primary,Active range-of-motion (ROM),PerfO,PerfO,1.0
+NCT01049373,secondary,Change in FFbH-R Between Screening and 2 Weeks,PRO,PRO,0.9962
+NCT07959770,primary,Leeds Sleep Evaluation Questionnaire (LSEQ) score,PRO,PRO,0.986
+NCT07685743,secondary,Rate of Reoperation,Survival,Survival,0.9141
+NCT04876859,secondary,Change in Harris Hip Score (HHS),ClinRO,ClinRO,0.9902
+NCT04347343,primary,Change in Quadriceps Strength From Baseline to 8 Weeks,PerfO,PerfO,0.5106
+NCT05454020,secondary,To evaluate systemic pharmacokinetic (PK) following topical administration to the knee. Blood will be collected for plasma PK assessments,Biomarker,Biomarker,0.9876
+NCT04562896,secondary,Modified Socket Comfort Score (Comfort),PRO,Other,0.5329
+NCT07550114,secondary,Length of Hospital Stay,Other,Other,0.9586
+NCT00958789,secondary,Knee Injury and Osteoarthritis Outcome Score (KOOS) Change From Pre-op to Post-op Visits,PRO,PRO,0.9955
+NCT05338320,primary,Time to first requested rescue analgesia (Minutes).,Survival,Survival,0.9792
+NCT00361894,primary,"Composite endpoint of total VTE i.e.: Any DVT (proximal and/or distal), Non fatal PE, Death of all causes",Composite,Composite,0.9998
+NCT06506604,secondary,Fear of movement,PRO,PRO,0.8852
+NCT04120311,secondary,A secondary outcome is assessment of visual acuity.,PerfO,Other,0.4841
+NCT05732818,secondary,Safety: Number of Patients with Reherniation/recurrent disc herniation,Safety,Safety,0.8638
+NCT07284615,secondary,Pain on movement control at 24h,PRO,PRO,0.9853
+NCT05156476,secondary,Attributable mortality during the trial,Survival,Survival,0.9833
+NCT07217405,primary,Change in Visual Analog Scale (VAS) score,PRO,PRO,0.9984
+NCT04745858,primary,Active Straight Leg Raise (SLR),PerfO,PerfO,0.9952
+NCT03822793,secondary,allogenic red blood cell transfusion,Safety,Safety,0.9578
+NCT04230616,primary,Difference in frequency of loosening,Imaging,Imaging,0.9032
+NCT06327243,primary,Knee Osteoarthritis Outcome Score (KOOS),PRO,PRO,0.9994
+NCT00456378,secondary,Neurological Status,ClinRO,ClinRO,0.919
+NCT05066334,secondary,Haematological evaluation: safety parameter,Biomarker,Biomarker,0.887
+NCT07531030,secondary,Total Rescue Analgesia Consumption.,Other,Other,0.9252
+NCT04375280,secondary,Title: Muscle Cross-Sectional Area (CSA) of the quadriceps muscles (cm^2),Imaging,Imaging,0.9979
+NCT04902196,primary,QST protocol (evaluation of pain processing) - temporal summation,PerfO,PerfO,0.822
+NCT05345249,secondary,Time to first opioid use/request,Survival,Survival,0.9899
+NCT04998188,secondary,Objective parameters -Range of motion,PerfO,PerfO,0.9991
+NCT04443166,primary,changes in cartilage thickness,Imaging,Imaging,0.9959
+NCT03491904,secondary,Incidence of anti-drug antibody (ADA),Biomarker,Biomarker,0.9052
+NCT00041509,primary,VTE,Safety,Survival,0.7987
+NCT01447160,secondary,SF-36 questionnaire,PRO,PRO,0.9994
+NCT04711304,primary,Adverse or severe adverse events associated with intraarticular administration of umbilical cord-derived Wharton's Jelly,Safety,Safety,0.9977
+NCT04662840,secondary,Comparison of incidence of complications in geniculate artery embolization vs geniculate nerve ablation vs sham,Safety,Safety,0.9706
+NCT07219771,secondary,Change from pretreatment Baseline in participant self-reported assessment of OA by PGA-OA score.,PRO,PRO,0.7385
+NCT03975101,secondary,Imaging changes in the knee joint,Imaging,Imaging,0.9958
+NCT07187362,primary,Solid spinal fusion,Imaging,Imaging,0.9989
+NCT00361894,secondary,The composite endpoint comprising major VTE and treatment-emergent major bleeding,Composite,Composite,0.9738
+NCT07232199,primary,Harris Hip Score (HHS),ClinRO,ClinRO,0.9834
+NCT03530930,secondary,Changes in serum levels of antibodies to collagen type II,Biomarker,Biomarker,0.9931
+NCT02748291,secondary,Objective assessment of participant physical function measured by OARSI (Osteoarthritis Research Society International) recommended functional tests for knee osteoarthritis - stair climb test,PerfO,PerfO,0.9148
+NCT07226700,secondary,"Opioid-free patients through POD2 (0-48hrs), POD7 (0-168hrs), POD14 (0-day 14)",Other,Other,0.8876
+NCT07705165,primary,Percent Change From Baseline in Composite Edema Index Based on Leg Circumference Measurements,Composite,Composite,0.9695
+NCT03113981,secondary,Harris Hip Score (HHS),ClinRO,ClinRO,0.9451
+NCT07277803,primary,Sensory Acuity Composite Score,Composite,Composite,0.9646
+NCT05314985,secondary,Postoperative activity level 6 weeks after TKA compared to usual care,PRO,PRO,0.6425
+NCT01810848,primary,MET Level (Exercise capacity),PerfO,Other,0.4552
+NCT06130813,primary,Postoperative complications,Safety,Safety,0.9688
+NCT05929066,secondary,Change from Baseline in IWQOL-Lite-CT Psychosocial Composite Score,PRO,Composite,0.9934
+NCT01174212,primary,Changes in cultures obtained preoperatively and intraoperatively,Biomarker,Survival,0.7375
+NCT03969875,secondary,Time to First Analgesic Request,Survival,Survival,0.9964
+NCT03744065,secondary,Block assessment at 24 hours,ClinRO,ClinRO,0.9371
+NCT04913987,secondary,Radiographic assessment,Imaging,Imaging,0.9972
+NCT04375280,secondary,Subcutaneous Adipose Tissue Thickness Over the Quadriceps (mm),Imaging,Imaging,0.9908
+NCT07284524,secondary,Number of fluoroscopic shots,Other,Imaging,0.7671
+NCT06469177,secondary,Health Systems Usage,Other,Composite,0.9737
+NCT00208494,primary,Composite Success/Failure,Composite,Composite,0.9965
+NCT00371683,secondary,"Event Rate for Participants With PE (Fatal or Non-Fatal), DVT (All, Symptomatic Proximal, and Distal, Asymptomatic) With Onset During the Intended Treatment Period",Composite,Composite,0.9704
+NCT04272606,primary,Transfusion,Safety,Safety,0.8568
+NCT06995300,secondary,Change from baseline in Japanese Orthopaedic Association scale,ClinRO,ClinRO,0.9673
+NCT04450485,primary,Knee Range of Motion preoperative,PerfO,PerfO,0.9996
+NCT06287021,secondary,Harris hip score,ClinRO,ClinRO,0.9959
+NCT05454566,primary,Analgesic use,Other,Other,0.9651
+NCT07624526,secondary,KOOS Jr Score,PRO,PRO,0.9997
+NCT00420277,secondary,Time to the second dosing trigger from the first dosing trigger,Survival,Survival,0.9197
+NCT07426562,secondary,Lumbar Range of Motion,PerfO,PerfO,0.9972
+NCT07668674,secondary,Functional connectivity of the anterior insula with pain-related brain regions (resting-state MRI),Imaging,Imaging,0.8732
+NCT03106584,secondary,Body Composition,Imaging,Imaging,0.9963
+NCT02197273,primary,Length of Stay in Hospital (Days),Other,Other,0.8681
+NCT05644132,primary,DASH Scores (Scale: 0-100),PRO,PRO,0.9783
+NCT05291793,primary,Visual Analogue Scale (VAS),PRO,PRO,0.9952
+NCT02762370,secondary,"Percent Time Blood Glucose Less Than 70 mg/dl, 70 - 180 mg/dl, 180.1 - 250.0 mg/dl, 250.1 - 350.0 mg/dl, and Greater Than 350.0 mg/dl",Biomarker,Biomarker,0.9477
+NCT05036174,secondary,Percentage of patients achieving minimal clinically important improvement (MCII) of visual analogue scale (VAS) pain,PRO,PRO,0.9589
+NCT02224183,secondary,Change in post-traumatic stress symptoms,PRO,Other,0.8331
+NCT03306810,secondary,Complications,Safety,Safety,0.9982
+NCT02539095,secondary,Number of Patients Who Are Satisfied With Improvement Assessed by Self-evaluation,PRO,Other,0.558
+NCT03133676,secondary,SAD Part: Mean Change From Baseline in Systolic and Diastolic Blood Pressure at Day 8,ClinRO,ClinRO,0.9989
+NCT04309227,secondary,Clinical Disease Activity Index (CDAI),ClinRO,Composite,0.9615
+NCT04971798,primary,"Treatment-emergent adverse effects as assessed by T, B and NK Cell Lymphocyte subsets",Safety,Safety,0.9972
+NCT00950326,primary,"The primary outcome measure will be the pain intensity of the affected joint during inpatient care, as assessed by the patient and the investigator",PRO,PRO,0.8926
+NCT00916331,secondary,transfusion,Safety,Safety,0.9851
+NCT05601427,secondary,Timed Up and Go Test,PerfO,PerfO,0.9066
+NCT02667067,primary,Number of Participants With Composite Clinical Success (CCS) of Simplify Disc,Composite,Composite,0.9715
+NCT00872222,secondary,Harris Hip Score,ClinRO,ClinRO,0.9902
+NCT02027974,secondary,"Improvement in Harris Hip Score from pre-surgery to 1, 2, and 3 years",ClinRO,ClinRO,0.992
+NCT00793234,primary,"Composite of the occurrence of asymptomatic DVT as detected by bilateral venography and symptomatic VTE, i.e. DVT or fatal or non-fatal PE.",Composite,Composite,0.9754
+NCT04868305,secondary,Reoperation rate,Survival,Survival,0.9885
+NCT04683913,secondary,Knee Joint Moments,PerfO,PerfO,0.9428
+NCT06937528,primary,Safety,Safety,Biomarker,0.9989
+NCT06113536,secondary,Objective parameters- Range of Motion,PerfO,PerfO,1.0
+NCT03201393,secondary,"The change from baseline in mean 7-day, 24-hour pain-related sleep interference (PRSI).",PRO,PRO,0.7954
+NCT01682980,secondary,Radiographic osteoarthritis progression,Imaging,Imaging,1.0
+NCT04971798,primary,Treatment-emergent adverse effects as assessed by Liver Function Test,Safety,Safety,0.9922
+NCT03740412,primary,Acceptability of intervention for participants,PRO,Other,0.6498
+NCT03513731,primary,Safety - Incidence of Treatment-Emergent Adverse Events experimental group,Safety,Safety,1.0
+NCT01683071,secondary,Time to First Opioid Rescue Through 72 Hours,Survival,Survival,0.9828
+NCT07665801,secondary,Assessment of Intrinsic Foot Muscle Strength,PerfO,PerfO,0.993
+NCT05889598,secondary,total bone density (Forearm),Imaging,Imaging,0.8509
+NCT07386548,primary,Change from Baseline in Intervertebral Disc Hydration at 2 Years,Imaging,Imaging,0.9943
+NCT06167304,secondary,Tampa Kinesiophobia Scale,PRO,PRO,0.997
+NCT00435773,secondary,Adverse events,Safety,Safety,1.0
+NCT06976242,primary,Change in Gluteus Medius Muscle Strength,PerfO,PerfO,0.9927
+NCT02512393,primary,Short Physical Performance Battery (SPPB),PerfO,PerfO,0.9998
+NCT06076278,primary,Gait Speed,PerfO,PerfO,0.9757
+NCT07141069,secondary,Numeric Pain Rating Scale (NPRS),PRO,PRO,0.9792
+NCT06491121,secondary,C-reactive protein (CRP) testing - Time necessary for completion: 2 min,Biomarker,Biomarker,0.9842
+NCT07858643,secondary,Visual Analog Score (VAS) Leg Change,PRO,Other,0.6695
+NCT07168603,secondary,MRI,Imaging,Imaging,0.9934
+NCT04750252,secondary,Efficacy of StroMel in assessment of OA of the knee post-treatment,Other,PRO,0.6542
+NCT03562429,secondary,Mitochondria research--the expression of messenger ribonucleic acid in Nuclear respiratory factor 1,Biomarker,Biomarker,0.8546
+NCT06763653,secondary,Average change in back pain VAS at 6 months,PRO,PRO,0.9956
+NCT03311009,primary,Difference in the number of GLPG1972 treated subjects and placebo subjects with abnormal clinical laboratory evaluations,Safety,Safety,0.9279
+NCT05751564,secondary,Responder status,Composite,Composite,0.9498
+NCT04893954,secondary,Disc degeneration,Imaging,Imaging,0.993
+NCT00627497,secondary,Blood Loss,Safety,Safety,0.9977
+NCT03525249,secondary,functional test,PerfO,PerfO,0.9396
+NCT07633925,primary,Harris hip score,ClinRO,ClinRO,0.9925
+NCT03869203,secondary,Postoperative surgical complication,Safety,Safety,0.9763
+NCT00584870,secondary,Time to Discontinuation Due to Lack of Efficacy,Survival,Survival,0.9786
+NCT00361894,secondary,Incidence of the composite endpoint that results from the primary endpoint by substituting VTE related death for all death,Composite,Composite,0.9717
+NCT03640338,secondary,Bony fusion,Imaging,Imaging,0.9998
+NCT07406711,secondary,Change in Sleep Latency score from baseline to Day 28 measured by the Pittsburgh Sleep Quality Index (PSQI),PRO,PRO,0.7501
+NCT01873053,primary,KWOMAC(Korean Western Ontario and McMaster Universities Osteoarthritis Index),PRO,Other,0.7273
+NCT07232199,primary,Change in Harris Hip Score (HHS) from baseline at 6 weeks,ClinRO,ClinRO,0.9794
+NCT03276143,primary,Incidence of composite endpoint of major and clinically relevant non-major bleeding,Composite,Composite,0.9993
+NCT05767164,primary,JOA score change,ClinRO,ClinRO,0.9652
+NCT05439343,secondary,Adverse events,Safety,Safety,0.9915
+NCT06183528,primary,mobilisation time,Survival,Survival,0.9485
+NCT04559295,secondary,Visual Analog Scale (VAS) for back pain,PRO,PRO,0.9933
+NCT00589108,secondary,Percentage of Knees Surviving at 5 Years,Survival,Survival,0.9911
+NCT00346216,secondary,The First Occurrence of a Major Adverse Cardiovascular Events (MACE),Composite,Composite,0.9913
+NCT04667390,primary,Implant position assessment,Imaging,Imaging,0.8968
+NCT01113762,secondary,T cell count,Biomarker,Biomarker,0.9757
+NCT02087436,secondary,Modified Harris Hip Score,ClinRO,ClinRO,0.9998
+NCT02930057,secondary,adverse events,Safety,Safety,0.9997
+NCT04891692,primary,Change in multifidus muscle function (% thickness change),Imaging,Imaging,0.9604
+NCT06233630,secondary,NLR,Biomarker,Biomarker,0.987
+NCT03954860,primary,Number of hematoma formation,Safety,Safety,0.8371
+NCT06771050,secondary,All-cause mortality at 12 months after platform entry,Survival,Survival,0.9983
+NCT02920866,secondary,4 Meter Walk (4MW),PerfO,Survival,0.7745
+NCT02255500,primary,Time to Peak Plasma Concentration (Tmax),Biomarker,Biomarker,0.9972
+NCT03321344,primary,Saftey,Safety,Safety,0.9986

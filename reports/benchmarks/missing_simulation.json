@@ -1,0 +1,247 @@
+{
+  "rows": [
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Complete case",
+      "bias": -0.2222,
+      "rmse": 0.2237,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2211,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Multiple imputation",
+      "bias": -0.0172,
+      "rmse": 0.0211,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2037,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=1)",
+      "bias": 0.1827,
+      "rmse": 0.1832,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2037,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.3825,
+      "rmse": 0.383,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2037,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Complete case",
+      "bias": -0.3903,
+      "rmse": 0.3918,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2428,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Multiple imputation",
+      "bias": -0.0334,
+      "rmse": 0.038,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2058,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=1)",
+      "bias": 0.3163,
+      "rmse": 0.3169,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2058,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.6659,
+      "rmse": 0.6665,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2058,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Complete case",
+      "bias": -0.0013,
+      "rmse": 0.0248,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2249,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Multiple imputation",
+      "bias": -0.0003,
+      "rmse": 0.0101,
+      "coverage": 1.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=1)",
+      "bias": 0.1999,
+      "rmse": 0.2004,
+      "coverage": 0.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.4001,
+      "rmse": 0.4006,
+      "coverage": 0.0,
+      "mean_ci_width": 0.205,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Complete case",
+      "bias": 0.0018,
+      "rmse": 0.0401,
+      "coverage": 0.99,
+      "mean_ci_width": 0.2495,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Multiple imputation",
+      "bias": -0.0003,
+      "rmse": 0.0176,
+      "coverage": 1.0,
+      "mean_ci_width": 0.2075,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=1)",
+      "bias": 0.3506,
+      "rmse": 0.3512,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2075,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MCAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.7015,
+      "rmse": 0.702,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2075,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Complete case",
+      "bias": -0.3297,
+      "rmse": 0.3307,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2134,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Multiple imputation",
+      "bias": -0.0677,
+      "rmse": 0.0688,
+      "coverage": 0.99,
+      "mean_ci_width": 0.2004,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=1)",
+      "bias": 0.1318,
+      "rmse": 0.1325,
+      "coverage": 0.005,
+      "mean_ci_width": 0.2004,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.2,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.3312,
+      "rmse": 0.3317,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2004,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Complete case",
+      "bias": -0.5534,
+      "rmse": 0.5545,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2299,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Multiple imputation",
+      "bias": -0.1179,
+      "rmse": 0.1192,
+      "coverage": 0.205,
+      "mean_ci_width": 0.2002,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=1)",
+      "bias": 0.2312,
+      "rmse": 0.232,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2002,
+      "true_mean": 4.7067
+    },
+    {
+      "mechanism": "MNAR",
+      "rate": 0.35,
+      "method": "Delta-adjusted MI (\u03b4=2)",
+      "bias": 0.5802,
+      "rmse": 0.5807,
+      "coverage": 0.0,
+      "mean_ci_width": 0.2002,
+      "true_mean": 4.7067
+    }
+  ],
+  "replications": 200,
+  "scenarios": 24,
+  "delta_note": "Delta-adjusted MI is a sensitivity analysis, not a preferred estimator; the sign and size of delta encode an untestable MNAR assumption."
+}

@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Clinical Trials & Patient Outcomes Intelligence"
+authors:
+  - family-names: "Khaled"
+    given-names: ""
+version: 1.0.0
+date-released: 2026-12-05
+license: MIT
+type: software
+repository-code: "https://github.com/btbkhaled/clinical-trials-patient-outcomes-intelligence"
+abstract: "A clinical evidence workspace linking ClinicalTrials.gov registry intelligence, endpoint classification, synthetic longitudinal PROMs, missing-data sensitivity and responder prediction. Research use only; the patient cohort is synthetic."
+keywords:
+  - clinical trials
+  - patient-reported outcomes
+  - PROMs
+  - ePROs
+  - missing data
+  - longitudinal analysis
+  - endpoint classification
+  - clinical data science
+  - nextjs

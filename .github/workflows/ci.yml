@@ -1,0 +1,85 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  python:
+    name: Python · lint, types and tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+        with:
+          enable-cache: true
+      - run: uv sync --frozen --extra dev --extra api
+      - run: uv run ruff check .
+      - run: uv run mypy src
+      - run: uv run pytest
+      - run: uv run python scripts/check_data_budget.py
+
+  nextjs:
+    name: Next.js · typecheck, build and routes
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
+          cache-dependency-path: dashboard/pnpm-lock.yaml
+      - working-directory: dashboard
+        run: pnpm install --frozen-lockfile
+      - working-directory: dashboard
+        run: pnpm typecheck
+      - working-directory: dashboard
+        run: pnpm build
+      - name: Smoke test all routes
+        run: |
+          cd dashboard
+          pnpm start -p 3000 &
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:3000/ || true)
+            [ "$code" = "200" ] && break
+            sleep 1
+          done
+          for path in "" landscape design endpoints proms trajectories missing models responder reporting methods; do
+            code=$(curl -s -o /dev/null -w "%{http_code}" "http://localhost:3000/$path")
+            echo "$code /$path"
+            [ "$code" = "200" ] || exit 1
+          done
+
+  docker:
+    name: Docker · dashboard image and smoke test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t clinical-trials-dashboard:ci .
+      - run: |
+          docker run -d --name clinical-trials-ci -p 3001:3000 clinical-trials-dashboard:ci
+          for i in $(seq 1 30); do
+            code=$(curl -s -o /dev/null -w "%{http_code}" http://localhost:3001/ || true)
+            [ "$code" = "200" ] && break
+            sleep 1
+          done
+          echo "home=$code"
+          curl -s http://localhost:3001/ | grep -q "Every trial is an argument"
+          docker rm -f clinical-trials-ci
+
+  r:
+    name: R · independent survival and mixed-model checks
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: r-lib/actions/setup-r@v2
+        with:
+          r-version: "4.4"
+      - name: Install jsonlite
+        run: Rscript -e 'if (!requireNamespace("jsonlite", quietly = TRUE)) install.packages("jsonlite", repos = "https://cloud.r-project.org")'
+      - run: Rscript r/01_survival.R
+      - run: Rscript r/02_mixed_models.R

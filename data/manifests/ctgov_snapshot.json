@@ -1,0 +1,104 @@
+{
+  "snapshot": "2026-12-05",
+  "generated_at": "2026-12-05T16:56:40.682654+00:00",
+  "source": "ClinicalTrials.gov API v2",
+  "base_url": "https://clinicaltrials.gov/api/v2/studies",
+  "filters": {
+    "study_type": "INTERVENTIONAL",
+    "start_date_min": "2000-01-01",
+    "start_date_max": "2026-12-31"
+  },
+  "unique_studies": 10928,
+  "studies_sha256": "714d9b2898f98bd5155bc61183bdfbd981780cca38eacff4b87eed5c02f933ff",
+  "fields": [
+    "protocolSection.identificationModule",
+    "protocolSection.statusModule",
+    "protocolSection.sponsorCollaboratorsModule",
+    "protocolSection.designModule",
+    "protocolSection.conditionsModule",
+    "protocolSection.armsInterventionsModule",
+    "protocolSection.outcomesModule",
+    "protocolSection.eligibilityModule",
+    "protocolSection.contactsLocationsModule",
+    "protocolSection.referencesModule",
+    "resultsSection.outcomeMeasuresModule",
+    "resultsSection.participantFlowModule",
+    "resultsSection.adverseEventsModule",
+    "hasResults"
+  ],
+  "conditions": [
+    {
+      "id": "low_back_pain",
+      "label": "Low back pain",
+      "query": "low back pain",
+      "group": "spine",
+      "reported_total": 0,
+      "downloaded": 2882,
+      "pages": 15
+    },
+    {
+      "id": "spinal_stenosis",
+      "label": "Spinal stenosis",
+      "query": "spinal stenosis",
+      "group": "spine",
+      "reported_total": 0,
+      "downloaded": 375,
+      "pages": 2
+    },
+    {
+      "id": "lumbar_fusion",
+      "label": "Lumbar fusion",
+      "query": "lumbar fusion",
+      "group": "spine",
+      "reported_total": 0,
+      "downloaded": 342,
+      "pages": 2
+    },
+    {
+      "id": "lumbar_disc_herniation",
+      "label": "Lumbar disc herniation",
+      "query": "lumbar disc herniation",
+      "group": "spine",
+      "reported_total": 0,
+      "downloaded": 344,
+      "pages": 2
+    },
+    {
+      "id": "degenerative_disc_disease",
+      "label": "Degenerative disc disease",
+      "query": "degenerative disc disease",
+      "group": "spine",
+      "reported_total": 0,
+      "downloaded": 340,
+      "pages": 2
+    },
+    {
+      "id": "osteoarthritis",
+      "label": "Osteoarthritis",
+      "query": "osteoarthritis",
+      "group": "joint",
+      "reported_total": 0,
+      "downloaded": 5150,
+      "pages": 26
+    },
+    {
+      "id": "knee_arthroplasty",
+      "label": "Knee arthroplasty",
+      "query": "knee arthroplasty",
+      "group": "joint",
+      "reported_total": 0,
+      "downloaded": 2421,
+      "pages": 13
+    },
+    {
+      "id": "hip_arthroplasty",
+      "label": "Hip arthroplasty",
+      "query": "hip arthroplasty",
+      "group": "joint",
+      "reported_total": 0,
+      "downloaded": 1075,
+      "pages": 6
+    }
+  ],
+  "note": "Raw NDJSON is gitignored; this manifest is committed for provenance."
+}

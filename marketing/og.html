@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; width: 1200px; height: 630px; overflow: hidden;
+    background: #f6f3ec; color: #14212b;
+    font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    position: relative;
+  }
+  body::before {
+    content: ""; position: absolute; inset: 0;
+    background:
+      radial-gradient(900px 520px at 4% -10%, rgba(14,107,92,.12), transparent 65%),
+      radial-gradient(700px 420px at 100% 0%, rgba(31,78,140,.10), transparent 62%);
+  }
+  .grid { position: relative; display: grid; grid-template-columns: 1.2fr .8fr; gap: 56px; padding: 56px 64px; height: 100%; }
+  .eyebrow { font-size: 15px; letter-spacing: .18em; text-transform: uppercase; font-weight: 700; color: #5b6b77; }
+  h1 { margin: 22px 0 0; font-family: Georgia, "Times New Roman", serif; font-weight: 500; font-size: 72px; line-height: .98; letter-spacing: -.04em; }
+  h1 em { color: #0e6b5c; font-weight: 500; }
+  p { margin: 26px 0 0; max-width: 640px; font-size: 21px; line-height: 1.45; color: #5b6b77; }
+  .badges { display: flex; gap: 10px; margin-top: 26px; }
+  .badge { border: 1px solid #d9d3c7; border-radius: 999px; padding: 8px 14px; font-size: 14px; color: #5b6b77; background: rgba(255,255,255,.6); }
+  .badge b { color: #0e6b5c; }
+  .panel { align-self: center; border: 1px solid #d9d3c7; background: rgba(255,255,255,.72); border-radius: 18px; padding: 26px; }
+  .panel .top { display: flex; justify-content: space-between; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: #5b6b77; font-weight: 700; }
+  .bars { display: flex; align-items: flex-end; gap: 6px; height: 190px; margin-top: 18px; }
+  .bar { flex: 1; background: rgba(14,107,92,.78); border-radius: 3px 3px 0 0; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 20px; border-top: 1px solid #d9d3c7; padding-top: 18px; }
+  .stat b { display: block; font-size: 28px; font-weight: 500; letter-spacing: -.02em; }
+  .stat span { display: block; margin-top: 4px; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: #5b6b77; }
+  .footer { position: absolute; left: 64px; bottom: 26px; font-size: 13px; color: #5b6b77; }
+</style>
+</head>
+<body>
+  <div class="grid">
+    <div>
+      <div class="eyebrow">Signature Project 04 · Clinical Data Science</div>
+      <h1>Every trial is an argument.<br /><em>Every outcome is evidence.</em></h1>
+      <p>Registry intelligence, endpoint science, longitudinal PROMs and missing-data robustness in one clinical evidence workspace.</p>
+      <div class="badges">
+        <span class="badge"><b>REAL</b> registry</span>
+        <span class="badge"><b>REAL</b> literature</span>
+        <span class="badge"><b>SYNTHETIC</b> cohort</span>
+      </div>
+    </div>
+    <div class="panel">
+      <div class="top"><span>Registry pulse</span><span>2000–2026</span></div>
+      <div class="bars">
+        <div class="bar" style="height:8%"></div><div class="bar" style="height:9%"></div><div class="bar" style="height:11%"></div>
+        <div class="bar" style="height:13%"></div><div class="bar" style="height:16%"></div><div class="bar" style="height:18%"></div>
+        <div class="bar" style="height:23%"></div><div class="bar" style="height:27%"></div><div class="bar" style="height:31%"></div>
+        <div class="bar" style="height:36%"></div><div class="bar" style="height:41%"></div><div class="bar" style="height:46%"></div>
+        <div class="bar" style="height:49%"></div><div class="bar" style="height:55%"></div><div class="bar" style="height:58%"></div>
+        <div class="bar" style="height:63%"></div><div class="bar" style="height:66%"></div><div class="bar" style="height:70%"></div>
+        <div class="bar" style="height:74%"></div><div class="bar" style="height:79%"></div><div class="bar" style="height:83%"></div>
+        <div class="bar" style="height:88%"></div><div class="bar" style="height:91%"></div><div class="bar" style="height:96%"></div>
+      </div>
+      <div class="stats">
+        <div class="stat"><b>10,928</b><span>trials</span></div>
+        <div class="stat"><b>73,848</b><span>outcomes</span></div>
+        <div class="stat"><b>2,800</b><span>synthetic patients</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="footer">Clinical Trials &amp; Patient Outcomes Intelligence · Research use only · no PHI</div>
+</body>
+</html>

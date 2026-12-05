@@ -1,0 +1,5251 @@
+{
+  "means": [
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit": 0.0,
+      "mean": 7.897469,
+      "ci_low": 7.831780823930855,
+      "ci_high": 7.963157176069145,
+      "n": 2000
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit": 0.25,
+      "mean": 6.833310532030401,
+      "ci_low": 6.758914186111179,
+      "ci_high": 6.907706877949623,
+      "n": 1842
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit": 3.0,
+      "mean": 4.662354016620498,
+      "ci_low": 4.549699909248043,
+      "ci_high": 4.775008123992954,
+      "n": 1805
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit": 6.0,
+      "mean": 4.6312795389048995,
+      "ci_low": 4.520281150263227,
+      "ci_high": 4.742277927546572,
+      "n": 1735
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit": 12.0,
+      "mean": 4.6213266832917705,
+      "ci_low": 4.508876349969037,
+      "ci_high": 4.733777016614504,
+      "n": 1604
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "COMI",
+      "visit": 24.0,
+      "mean": 4.610174226061915,
+      "ci_low": 4.489853361669439,
+      "ci_high": 4.73049509045439,
+      "n": 1389
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 0.0,
+      "mean": 0.3599635,
+      "ci_low": 0.35252932843934776,
+      "ci_high": 0.36739767156065223,
+      "n": 2000
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 0.25,
+      "mean": 0.4513528150134048,
+      "ci_low": 0.4435663657333815,
+      "ci_high": 0.4591392642934281,
+      "n": 1865
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 3.0,
+      "mean": 0.5513213694091662,
+      "ci_low": 0.5436702768253255,
+      "ci_high": 0.5589724619930069,
+      "n": 1811
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 6.0,
+      "mean": 0.5966570588235294,
+      "ci_low": 0.5885758503814947,
+      "ci_high": 0.604738267265564,
+      "n": 1700
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 12.0,
+      "mean": 0.6412477183833116,
+      "ci_low": 0.6326127137912854,
+      "ci_high": 0.6498827229753379,
+      "n": 1534
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 24.0,
+      "mean": 0.6396208178438662,
+      "ci_low": 0.6293540476357636,
+      "ci_high": 0.6498875880519687,
+      "n": 1345
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit": 0.0,
+      "mean": 49.748135999999995,
+      "ci_low": 49.17940095428188,
+      "ci_high": 50.31687104571811,
+      "n": 2000
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit": 0.25,
+      "mean": 55.57046955128206,
+      "ci_low": 54.98668214853348,
+      "ci_high": 56.154256954030636,
+      "n": 1872
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit": 3.0,
+      "mean": 60.63706541019956,
+      "ci_low": 60.040579510814986,
+      "ci_high": 61.233551309584136,
+      "n": 1804
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit": 6.0,
+      "mean": 64.15394362889019,
+      "ci_low": 63.5378060477603,
+      "ci_high": 64.77008121002008,
+      "n": 1703
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit": 12.0,
+      "mean": 64.44673384516955,
+      "ci_low": 63.81792499814118,
+      "ci_high": 65.07554269219791,
+      "n": 1563
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "EQ_VAS",
+      "visit": 24.0,
+      "mean": 64.52315065502184,
+      "ci_low": 63.82865056043724,
+      "ci_high": 65.21765074960643,
+      "n": 1374
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit": 0.0,
+      "mean": 6.6216635,
+      "ci_low": 6.556674931980435,
+      "ci_high": 6.686652068019566,
+      "n": 2000
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit": 0.25,
+      "mean": 5.614081958488558,
+      "ci_low": 5.547558403909389,
+      "ci_high": 5.680605513067728,
+      "n": 1879
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit": 3.0,
+      "mean": 4.598785518376302,
+      "ci_low": 4.529133537002851,
+      "ci_high": 4.6684374997497535,
+      "n": 1823
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit": 6.0,
+      "mean": 4.429520093185789,
+      "ci_low": 4.357889034285426,
+      "ci_high": 4.501151152086152,
+      "n": 1717
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit": 12.0,
+      "mean": 4.211515329419439,
+      "ci_low": 4.13487620205075,
+      "ci_high": 4.288154456788128,
+      "n": 1533
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PAIN_NRS",
+      "visit": 24.0,
+      "mean": 4.239112391930836,
+      "ci_low": 4.158347932322351,
+      "ci_high": 4.319876851539321,
+      "n": 1388
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit": 0.0,
+      "mean": 33.919109,
+      "ci_low": 33.707783917387935,
+      "ci_high": 34.13043408261206,
+      "n": 2000
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit": 0.25,
+      "mean": 36.851807158119655,
+      "ci_low": 36.63459440277685,
+      "ci_high": 37.06901991346246,
+      "n": 1872
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit": 3.0,
+      "mean": 39.801803910614524,
+      "ci_low": 39.58068753074038,
+      "ci_high": 40.02292029048867,
+      "n": 1790
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit": 6.0,
+      "mean": 41.94947508690614,
+      "ci_low": 41.7240990582703,
+      "ci_high": 42.17485111554198,
+      "n": 1726
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit": 12.0,
+      "mean": 42.949765625,
+      "ci_low": 42.704771918469696,
+      "ci_high": 43.1947593315303,
+      "n": 1536
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "PROMIS_PF",
+      "visit": 24.0,
+      "mean": 42.929174927113706,
+      "ci_low": 42.67552886839686,
+      "ci_high": 43.18282098583055,
+      "n": 1372
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit": 0.0,
+      "mean": 2.5141210000000003,
+      "ci_low": 2.4812289017985596,
+      "ci_high": 2.547013098201441,
+      "n": 2000
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit": 0.25,
+      "mean": 3.201127060074428,
+      "ci_low": 3.166138354292873,
+      "ci_high": 3.2361157658559834,
+      "n": 1881
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit": 3.0,
+      "mean": 3.691211790393013,
+      "ci_low": 3.657529958212824,
+      "ci_high": 3.7248936225732017,
+      "n": 1832
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit": 6.0,
+      "mean": 3.870105141536684,
+      "ci_low": 3.8352955279126615,
+      "ci_high": 3.904914755160706,
+      "n": 1731
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit": 12.0,
+      "mean": 3.9497670025188913,
+      "ci_low": 3.915211329109234,
+      "ci_high": 3.984322675928549,
+      "n": 1588
+    },
+    {
+      "cohort": "SYN-SPINE-01",
+      "outcome": "SATISFACTION",
+      "visit": 24.0,
+      "mean": 3.954672572643515,
+      "ci_low": 3.917691978745989,
+      "ci_high": 3.9916531665410404,
+      "n": 1411
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 0.0,
+      "mean": 0.45085625,
+      "ci_low": 0.4388257844014948,
+      "ci_high": 0.46288671559850525,
+      "n": 800
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 0.25,
+      "mean": 0.5215811170212765,
+      "ci_low": 0.5089972978733608,
+      "ci_high": 0.5341649361691923,
+      "n": 752
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 3.0,
+      "mean": 0.6142233429394813,
+      "ci_low": 0.6012601443207526,
+      "ci_high": 0.6271865415582101,
+      "n": 694
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 6.0,
+      "mean": 0.6771772727272728,
+      "ci_low": 0.6646836636568315,
+      "ci_high": 0.6896708817977141,
+      "n": 660
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 12.0,
+      "mean": 0.7170407166123779,
+      "ci_low": 0.7038100673884027,
+      "ci_high": 0.7302713658363531,
+      "n": 614
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ5D_INDEX",
+      "visit": 24.0,
+      "mean": 0.7275320754716981,
+      "ci_low": 0.7118384895877841,
+      "ci_high": 0.7432256613556121,
+      "n": 530
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit": 0.0,
+      "mean": 52.12375875,
+      "ci_low": 51.2182710928155,
+      "ci_high": 53.0292464071845,
+      "n": 800
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit": 0.25,
+      "mean": 58.12150683060109,
+      "ci_low": 57.1425848806637,
+      "ci_high": 59.100428780538486,
+      "n": 732
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit": 3.0,
+      "mean": 64.45673595505617,
+      "ci_low": 63.473771846136664,
+      "ci_high": 65.43970006397568,
+      "n": 712
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit": 6.0,
+      "mean": 68.00442920353981,
+      "ci_low": 67.00378733481048,
+      "ci_high": 69.00507107226915,
+      "n": 678
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit": 12.0,
+      "mean": 69.54077108433734,
+      "ci_low": 68.47198114630132,
+      "ci_high": 70.60956102237336,
+      "n": 581
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "EQ_VAS",
+      "visit": 24.0,
+      "mean": 69.41542395437264,
+      "ci_low": 68.32887159925315,
+      "ci_high": 70.50197630949214,
+      "n": 526
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit": 0.0,
+      "mean": 5.997065,
+      "ci_low": 5.89439362286979,
+      "ci_high": 6.09973637713021,
+      "n": 800
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit": 0.25,
+      "mean": 5.236278378378378,
+      "ci_low": 5.133197452417608,
+      "ci_high": 5.339359304339148,
+      "n": 740
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit": 3.0,
+      "mean": 4.235541490857946,
+      "ci_low": 4.1305231382576135,
+      "ci_high": 4.340559843458278,
+      "n": 711
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit": 6.0,
+      "mean": 3.621920777279522,
+      "ci_low": 3.513118507365931,
+      "ci_high": 3.7307230471931128,
+      "n": 669
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit": 12.0,
+      "mean": 3.0608667763157897,
+      "ci_low": 2.9422610444011967,
+      "ci_high": 3.1794725082303827,
+      "n": 608
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PAIN_NRS",
+      "visit": 24.0,
+      "mean": 3.0786432637571157,
+      "ci_low": 2.9531843692421536,
+      "ci_high": 3.204102158272078,
+      "n": 527
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit": 0.0,
+      "mean": 33.09751,
+      "ci_low": 32.765251072209146,
+      "ci_high": 33.42976892779085,
+      "n": 800
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit": 0.25,
+      "mean": 36.02672991689751,
+      "ci_low": 35.676837860686,
+      "ci_high": 36.37662197310902,
+      "n": 722
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit": 3.0,
+      "mean": 38.959735549132944,
+      "ci_low": 38.609894047986224,
+      "ci_high": 39.309577050279664,
+      "n": 692
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit": 6.0,
+      "mean": 40.78311077844312,
+      "ci_low": 40.41622634941521,
+      "ci_high": 41.14999520747102,
+      "n": 668
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit": 12.0,
+      "mean": 41.84657937806874,
+      "ci_low": 41.473472686316995,
+      "ci_high": 42.21968606982048,
+      "n": 611
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "PROMIS_PF",
+      "visit": 24.0,
+      "mean": 42.10170097087378,
+      "ci_low": 41.69984902033017,
+      "ci_high": 42.50355292141739,
+      "n": 515
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit": 0.0,
+      "mean": 2.52915875,
+      "ci_low": 2.4779232841543077,
+      "ci_high": 2.5803942158456925,
+      "n": 800
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit": 0.25,
+      "mean": 3.3370575342465747,
+      "ci_low": 3.279676554769522,
+      "ci_high": 3.3944385137236273,
+      "n": 730
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit": 3.0,
+      "mean": 3.7974921316165955,
+      "ci_low": 3.7433216544203334,
+      "ci_high": 3.8516626088128576,
+      "n": 699
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit": 6.0,
+      "mean": 4.007317293233083,
+      "ci_low": 3.954096452108746,
+      "ci_high": 4.06053813435742,
+      "n": 665
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit": 12.0,
+      "mean": 4.115425925925926,
+      "ci_low": 4.060582074426342,
+      "ci_high": 4.170269777425511,
+      "n": 594
+    },
+    {
+      "cohort": "SYN-TKA-01",
+      "outcome": "SATISFACTION",
+      "visit": 24.0,
+      "mean": 4.046335238095238,
+      "ci_low": 3.98343493077726,
+      "ci_high": 4.109235545413216,
+      "n": 525
+    }
+  ],
+  "sample": [
+    {
+      "patient_id": "SYN-01741",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.819
+        },
+        {
+          "visit": 0.25,
+          "value": 7.315
+        },
+        {
+          "visit": 3.0,
+          "value": 3.334
+        },
+        {
+          "visit": 6.0,
+          "value": 3.433
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 4.848
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01908",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.854
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 6.593
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 6.364
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00344",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.037
+        },
+        {
+          "visit": 0.25,
+          "value": 6.505
+        },
+        {
+          "visit": 3.0,
+          "value": 6.218
+        },
+        {
+          "visit": 6.0,
+          "value": 5.56
+        },
+        {
+          "visit": 12.0,
+          "value": 4.494
+        },
+        {
+          "visit": 24.0,
+          "value": 6.318
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00626",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.588
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": 2.786
+        },
+        {
+          "visit": 6.0,
+          "value": 3.024
+        },
+        {
+          "visit": 12.0,
+          "value": 3.002
+        },
+        {
+          "visit": 24.0,
+          "value": 3.449
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00806",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 6.702
+        },
+        {
+          "visit": 3.0,
+          "value": 5.454
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 5.18
+        },
+        {
+          "visit": 24.0,
+          "value": 4.967
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01329",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 4.783
+        },
+        {
+          "visit": 12.0,
+          "value": 5.866
+        },
+        {
+          "visit": 24.0,
+          "value": 4.931
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01268",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.346
+        },
+        {
+          "visit": 0.25,
+          "value": 6.746
+        },
+        {
+          "visit": 3.0,
+          "value": 5.395
+        },
+        {
+          "visit": 6.0,
+          "value": 6.658
+        },
+        {
+          "visit": 12.0,
+          "value": 5.94
+        },
+        {
+          "visit": 24.0,
+          "value": 6.193
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00244",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.762
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 2.256
+        },
+        {
+          "visit": 12.0,
+          "value": 1.903
+        },
+        {
+          "visit": 24.0,
+          "value": 2.323
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00034",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.703
+        },
+        {
+          "visit": 0.25,
+          "value": 6.092
+        },
+        {
+          "visit": 3.0,
+          "value": 5.983
+        },
+        {
+          "visit": 6.0,
+          "value": 5.796
+        },
+        {
+          "visit": 12.0,
+          "value": 6.848
+        },
+        {
+          "visit": 24.0,
+          "value": 6.491
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00780",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.068
+        },
+        {
+          "visit": 0.25,
+          "value": 7.458
+        },
+        {
+          "visit": 3.0,
+          "value": 6.689
+        },
+        {
+          "visit": 6.0,
+          "value": 5.593
+        },
+        {
+          "visit": 12.0,
+          "value": 5.721
+        },
+        {
+          "visit": 24.0,
+          "value": 5.03
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00793",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.181
+        },
+        {
+          "visit": 0.25,
+          "value": 9.219
+        },
+        {
+          "visit": 3.0,
+          "value": 7.889
+        },
+        {
+          "visit": 6.0,
+          "value": 8.129
+        },
+        {
+          "visit": 12.0,
+          "value": 8.209
+        },
+        {
+          "visit": 24.0,
+          "value": 8.296
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01880",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.389
+        },
+        {
+          "visit": 0.25,
+          "value": 6.284
+        },
+        {
+          "visit": 3.0,
+          "value": 5.458
+        },
+        {
+          "visit": 6.0,
+          "value": 3.533
+        },
+        {
+          "visit": 12.0,
+          "value": 3.244
+        },
+        {
+          "visit": 24.0,
+          "value": 2.703
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00058",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 8.242
+        },
+        {
+          "visit": 3.0,
+          "value": 5.417
+        },
+        {
+          "visit": 6.0,
+          "value": 5.736
+        },
+        {
+          "visit": 12.0,
+          "value": 5.589
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00369",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.896
+        },
+        {
+          "visit": 0.25,
+          "value": 5.676
+        },
+        {
+          "visit": 3.0,
+          "value": 2.855
+        },
+        {
+          "visit": 6.0,
+          "value": 3.004
+        },
+        {
+          "visit": 12.0,
+          "value": 1.957
+        },
+        {
+          "visit": 24.0,
+          "value": 2.761
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01978",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 3.804
+        },
+        {
+          "visit": 0.25,
+          "value": 2.591
+        },
+        {
+          "visit": 3.0,
+          "value": 0.159
+        },
+        {
+          "visit": 6.0,
+          "value": 0.0
+        },
+        {
+          "visit": 12.0,
+          "value": 1.128
+        },
+        {
+          "visit": 24.0,
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00814",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.404
+        },
+        {
+          "visit": 0.25,
+          "value": 7.367
+        },
+        {
+          "visit": 3.0,
+          "value": 6.593
+        },
+        {
+          "visit": 6.0,
+          "value": 7.862
+        },
+        {
+          "visit": 12.0,
+          "value": 8.422
+        },
+        {
+          "visit": 24.0,
+          "value": 8.46
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00115",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.519
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": 8.553
+        },
+        {
+          "visit": 6.0,
+          "value": 7.926
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 8.265
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01948",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.127
+        },
+        {
+          "visit": 0.25,
+          "value": 9.813
+        },
+        {
+          "visit": 3.0,
+          "value": 9.382
+        },
+        {
+          "visit": 6.0,
+          "value": 8.23
+        },
+        {
+          "visit": 12.0,
+          "value": 9.099
+        },
+        {
+          "visit": 24.0,
+          "value": 7.834
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00544",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.124
+        },
+        {
+          "visit": 0.25,
+          "value": 8.962
+        },
+        {
+          "visit": 3.0,
+          "value": 8.562
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 9.656
+        },
+        {
+          "visit": 24.0,
+          "value": 9.695
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01878",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.857
+        },
+        {
+          "visit": 0.25,
+          "value": 9.217
+        },
+        {
+          "visit": 3.0,
+          "value": 9.613
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 9.972
+        },
+        {
+          "visit": 24.0,
+          "value": 9.884
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01727",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.455
+        },
+        {
+          "visit": 0.25,
+          "value": 6.086
+        },
+        {
+          "visit": 3.0,
+          "value": 2.817
+        },
+        {
+          "visit": 6.0,
+          "value": 2.3
+        },
+        {
+          "visit": 12.0,
+          "value": 2.833
+        },
+        {
+          "visit": 24.0,
+          "value": 3.23
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00723",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.264
+        },
+        {
+          "visit": 0.25,
+          "value": 5.555
+        },
+        {
+          "visit": 3.0,
+          "value": 1.96
+        },
+        {
+          "visit": 6.0,
+          "value": 2.147
+        },
+        {
+          "visit": 12.0,
+          "value": 1.645
+        },
+        {
+          "visit": 24.0,
+          "value": 2.246
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00555",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 10.0
+        },
+        {
+          "visit": 3.0,
+          "value": 9.103
+        },
+        {
+          "visit": 6.0,
+          "value": 8.104
+        },
+        {
+          "visit": 12.0,
+          "value": 7.655
+        },
+        {
+          "visit": 24.0,
+          "value": 8.12
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00054",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.518
+        },
+        {
+          "visit": 0.25,
+          "value": 5.652
+        },
+        {
+          "visit": 3.0,
+          "value": 3.492
+        },
+        {
+          "visit": 6.0,
+          "value": 3.848
+        },
+        {
+          "visit": 12.0,
+          "value": 3.162
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01701",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.977
+        },
+        {
+          "visit": 0.25,
+          "value": 8.625
+        },
+        {
+          "visit": 3.0,
+          "value": 10.0
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00817",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.051
+        },
+        {
+          "visit": 0.25,
+          "value": 7.304
+        },
+        {
+          "visit": 3.0,
+          "value": 7.141
+        },
+        {
+          "visit": 6.0,
+          "value": 7.616
+        },
+        {
+          "visit": 12.0,
+          "value": 6.861
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01035",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.395
+        },
+        {
+          "visit": 0.25,
+          "value": 7.478
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 6.676
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 4.579
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01797",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.581
+        },
+        {
+          "visit": 0.25,
+          "value": 6.63
+        },
+        {
+          "visit": 3.0,
+          "value": 2.867
+        },
+        {
+          "visit": 6.0,
+          "value": 3.581
+        },
+        {
+          "visit": 12.0,
+          "value": 4.139
+        },
+        {
+          "visit": 24.0,
+          "value": 3.614
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00716",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.761
+        },
+        {
+          "visit": 0.25,
+          "value": 5.139
+        },
+        {
+          "visit": 3.0,
+          "value": 3.219
+        },
+        {
+          "visit": 6.0,
+          "value": 2.675
+        },
+        {
+          "visit": 12.0,
+          "value": 3.443
+        },
+        {
+          "visit": 24.0,
+          "value": 3.968
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00447",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.949
+        },
+        {
+          "visit": 0.25,
+          "value": 4.073
+        },
+        {
+          "visit": 3.0,
+          "value": 1.289
+        },
+        {
+          "visit": 6.0,
+          "value": 1.092
+        },
+        {
+          "visit": 12.0,
+          "value": 1.318
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01491",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.542
+        },
+        {
+          "visit": 0.25,
+          "value": 9.299
+        },
+        {
+          "visit": 3.0,
+          "value": 8.698
+        },
+        {
+          "visit": 6.0,
+          "value": 7.745
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00724",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.658
+        },
+        {
+          "visit": 0.25,
+          "value": 5.573
+        },
+        {
+          "visit": 3.0,
+          "value": 2.291
+        },
+        {
+          "visit": 6.0,
+          "value": 3.195
+        },
+        {
+          "visit": 12.0,
+          "value": 3.333
+        },
+        {
+          "visit": 24.0,
+          "value": 4.313
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00209",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.1
+        },
+        {
+          "visit": 0.25,
+          "value": 6.213
+        },
+        {
+          "visit": 3.0,
+          "value": 6.319
+        },
+        {
+          "visit": 6.0,
+          "value": 6.085
+        },
+        {
+          "visit": 12.0,
+          "value": 5.624
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01323",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.683
+        },
+        {
+          "visit": 0.25,
+          "value": 9.747
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 9.835
+        },
+        {
+          "visit": 24.0,
+          "value": 10.0
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01292",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.569
+        },
+        {
+          "visit": 0.25,
+          "value": 6.421
+        },
+        {
+          "visit": 3.0,
+          "value": 4.478
+        },
+        {
+          "visit": 6.0,
+          "value": 4.136
+        },
+        {
+          "visit": 12.0,
+          "value": 4.041
+        },
+        {
+          "visit": 24.0,
+          "value": 2.783
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01519",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.52
+        },
+        {
+          "visit": 0.25,
+          "value": 8.073
+        },
+        {
+          "visit": 3.0,
+          "value": 4.896
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 5.287
+        },
+        {
+          "visit": 24.0,
+          "value": 5.947
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00807",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 4.611
+        },
+        {
+          "visit": 0.25,
+          "value": 5.299
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01160",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.017
+        },
+        {
+          "visit": 0.25,
+          "value": 5.888
+        },
+        {
+          "visit": 3.0,
+          "value": 2.474
+        },
+        {
+          "visit": 6.0,
+          "value": 3.476
+        },
+        {
+          "visit": 12.0,
+          "value": 2.899
+        },
+        {
+          "visit": 24.0,
+          "value": 4.072
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01764",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.951
+        },
+        {
+          "visit": 0.25,
+          "value": 5.826
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 2.25
+        },
+        {
+          "visit": 12.0,
+          "value": 2.805
+        },
+        {
+          "visit": 24.0,
+          "value": 3.059
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00631",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.391
+        },
+        {
+          "visit": 0.25,
+          "value": 6.066
+        },
+        {
+          "visit": 3.0,
+          "value": 2.547
+        },
+        {
+          "visit": 6.0,
+          "value": 3.359
+        },
+        {
+          "visit": 12.0,
+          "value": 2.561
+        },
+        {
+          "visit": 24.0,
+          "value": 2.789
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01507",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.146
+        },
+        {
+          "visit": 0.25,
+          "value": 4.487
+        },
+        {
+          "visit": 3.0,
+          "value": 0.335
+        },
+        {
+          "visit": 6.0,
+          "value": 0.975
+        },
+        {
+          "visit": 12.0,
+          "value": 1.535
+        },
+        {
+          "visit": 24.0,
+          "value": 0.977
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01180",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.04
+        },
+        {
+          "visit": 0.25,
+          "value": 5.231
+        },
+        {
+          "visit": 3.0,
+          "value": 3.085
+        },
+        {
+          "visit": 6.0,
+          "value": 2.447
+        },
+        {
+          "visit": 12.0,
+          "value": 2.604
+        },
+        {
+          "visit": 24.0,
+          "value": 2.642
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01875",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.717
+        },
+        {
+          "visit": 0.25,
+          "value": 7.213
+        },
+        {
+          "visit": 3.0,
+          "value": 3.21
+        },
+        {
+          "visit": 6.0,
+          "value": 4.063
+        },
+        {
+          "visit": 12.0,
+          "value": 3.691
+        },
+        {
+          "visit": 24.0,
+          "value": 3.615
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00909",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 4.497
+        },
+        {
+          "visit": 0.25,
+          "value": 4.525
+        },
+        {
+          "visit": 3.0,
+          "value": 3.969
+        },
+        {
+          "visit": 6.0,
+          "value": 4.237
+        },
+        {
+          "visit": 12.0,
+          "value": 3.871
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01418",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.049
+        },
+        {
+          "visit": 0.25,
+          "value": 4.392
+        },
+        {
+          "visit": 3.0,
+          "value": 1.286
+        },
+        {
+          "visit": 6.0,
+          "value": 1.613
+        },
+        {
+          "visit": 12.0,
+          "value": 1.48
+        },
+        {
+          "visit": 24.0,
+          "value": 1.811
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01829",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.873
+        },
+        {
+          "visit": 0.25,
+          "value": 6.194
+        },
+        {
+          "visit": 3.0,
+          "value": 2.341
+        },
+        {
+          "visit": 6.0,
+          "value": 2.026
+        },
+        {
+          "visit": 12.0,
+          "value": 3.607
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00757",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 4.979
+        },
+        {
+          "visit": 0.25,
+          "value": 3.502
+        },
+        {
+          "visit": 3.0,
+          "value": 0.575
+        },
+        {
+          "visit": 6.0,
+          "value": 1.179
+        },
+        {
+          "visit": 12.0,
+          "value": 0.273
+        },
+        {
+          "visit": 24.0,
+          "value": 1.107
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00841",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 9.165
+        },
+        {
+          "visit": 3.0,
+          "value": 5.611
+        },
+        {
+          "visit": 6.0,
+          "value": 4.753
+        },
+        {
+          "visit": 12.0,
+          "value": 4.97
+        },
+        {
+          "visit": 24.0,
+          "value": 6.146
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00635",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.665
+        },
+        {
+          "visit": 0.25,
+          "value": 6.003
+        },
+        {
+          "visit": 3.0,
+          "value": 5.271
+        },
+        {
+          "visit": 6.0,
+          "value": 5.762
+        },
+        {
+          "visit": 12.0,
+          "value": 5.685
+        },
+        {
+          "visit": 24.0,
+          "value": 3.708
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01311",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.051
+        },
+        {
+          "visit": 0.25,
+          "value": 8.469
+        },
+        {
+          "visit": 3.0,
+          "value": 8.311
+        },
+        {
+          "visit": 6.0,
+          "value": 8.01
+        },
+        {
+          "visit": 12.0,
+          "value": 6.776
+        },
+        {
+          "visit": 24.0,
+          "value": 7.124
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01773",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.173
+        },
+        {
+          "visit": 0.25,
+          "value": 6.447
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 6.168
+        },
+        {
+          "visit": 12.0,
+          "value": 6.388
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00783",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.843
+        },
+        {
+          "visit": 0.25,
+          "value": 7.518
+        },
+        {
+          "visit": 3.0,
+          "value": 6.836
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 5.316
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01031",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.647
+        },
+        {
+          "visit": 0.25,
+          "value": 8.036
+        },
+        {
+          "visit": 3.0,
+          "value": 3.29
+        },
+        {
+          "visit": 6.0,
+          "value": 3.896
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 3.471
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00663",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.74
+        },
+        {
+          "visit": 0.25,
+          "value": 6.127
+        },
+        {
+          "visit": 3.0,
+          "value": 3.442
+        },
+        {
+          "visit": 6.0,
+          "value": 2.804
+        },
+        {
+          "visit": 12.0,
+          "value": 3.051
+        },
+        {
+          "visit": 24.0,
+          "value": 2.568
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00350",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.938
+        },
+        {
+          "visit": 0.25,
+          "value": 6.52
+        },
+        {
+          "visit": 3.0,
+          "value": 3.791
+        },
+        {
+          "visit": 6.0,
+          "value": 2.776
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01442",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.771
+        },
+        {
+          "visit": 0.25,
+          "value": 9.255
+        },
+        {
+          "visit": 3.0,
+          "value": 8.318
+        },
+        {
+          "visit": 6.0,
+          "value": 6.554
+        },
+        {
+          "visit": 12.0,
+          "value": 7.095
+        },
+        {
+          "visit": 24.0,
+          "value": 6.505
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01200",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.1
+        },
+        {
+          "visit": 0.25,
+          "value": 6.877
+        },
+        {
+          "visit": 3.0,
+          "value": 4.232
+        },
+        {
+          "visit": 6.0,
+          "value": 3.666
+        },
+        {
+          "visit": 12.0,
+          "value": 3.817
+        },
+        {
+          "visit": 24.0,
+          "value": 4.073
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00587",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 8.209
+        },
+        {
+          "visit": 3.0,
+          "value": 5.2
+        },
+        {
+          "visit": 6.0,
+          "value": 4.95
+        },
+        {
+          "visit": 12.0,
+          "value": 5.832
+        },
+        {
+          "visit": 24.0,
+          "value": 5.493
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01394",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 8.005
+        },
+        {
+          "visit": 3.0,
+          "value": 4.873
+        },
+        {
+          "visit": 6.0,
+          "value": 4.634
+        },
+        {
+          "visit": 12.0,
+          "value": 5.331
+        },
+        {
+          "visit": 24.0,
+          "value": 4.836
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01851",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.16
+        },
+        {
+          "visit": 0.25,
+          "value": 7.985
+        },
+        {
+          "visit": 3.0,
+          "value": 8.617
+        },
+        {
+          "visit": 6.0,
+          "value": 8.929
+        },
+        {
+          "visit": 12.0,
+          "value": 6.989
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01790",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.08
+        },
+        {
+          "visit": 0.25,
+          "value": 5.014
+        },
+        {
+          "visit": 3.0,
+          "value": 1.22
+        },
+        {
+          "visit": 6.0,
+          "value": 1.262
+        },
+        {
+          "visit": 12.0,
+          "value": 1.74
+        },
+        {
+          "visit": 24.0,
+          "value": 1.265
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01260",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.523
+        },
+        {
+          "visit": 0.25,
+          "value": 6.948
+        },
+        {
+          "visit": 3.0,
+          "value": 5.324
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 5.991
+        },
+        {
+          "visit": 24.0,
+          "value": 5.291
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01094",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.621
+        },
+        {
+          "visit": 0.25,
+          "value": 8.642
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 9.187
+        },
+        {
+          "visit": 12.0,
+          "value": 9.657
+        },
+        {
+          "visit": 24.0,
+          "value": 8.809
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01466",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.264
+        },
+        {
+          "visit": 0.25,
+          "value": 7.643
+        },
+        {
+          "visit": 3.0,
+          "value": 4.612
+        },
+        {
+          "visit": 6.0,
+          "value": 4.02
+        },
+        {
+          "visit": 12.0,
+          "value": 4.645
+        },
+        {
+          "visit": 24.0,
+          "value": 4.879
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01721",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.39
+        },
+        {
+          "visit": 0.25,
+          "value": 8.509
+        },
+        {
+          "visit": 3.0,
+          "value": 9.204
+        },
+        {
+          "visit": 6.0,
+          "value": 8.608
+        },
+        {
+          "visit": 12.0,
+          "value": 9.308
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00710",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.714
+        },
+        {
+          "visit": 0.25,
+          "value": 5.782
+        },
+        {
+          "visit": 3.0,
+          "value": 2.589
+        },
+        {
+          "visit": 6.0,
+          "value": 3.09
+        },
+        {
+          "visit": 12.0,
+          "value": 2.366
+        },
+        {
+          "visit": 24.0,
+          "value": 2.884
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00772",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.653
+        },
+        {
+          "visit": 0.25,
+          "value": 4.863
+        },
+        {
+          "visit": 3.0,
+          "value": 2.126
+        },
+        {
+          "visit": 6.0,
+          "value": 1.711
+        },
+        {
+          "visit": 12.0,
+          "value": 3.618
+        },
+        {
+          "visit": 24.0,
+          "value": 2.133
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01340",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.364
+        },
+        {
+          "visit": 0.25,
+          "value": 7.501
+        },
+        {
+          "visit": 3.0,
+          "value": 7.035
+        },
+        {
+          "visit": 6.0,
+          "value": 8.481
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 7.867
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00789",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.532
+        },
+        {
+          "visit": 0.25,
+          "value": 7.194
+        },
+        {
+          "visit": 3.0,
+          "value": 3.348
+        },
+        {
+          "visit": 6.0,
+          "value": 2.913
+        },
+        {
+          "visit": 12.0,
+          "value": 4.453
+        },
+        {
+          "visit": 24.0,
+          "value": 3.98
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00595",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.764
+        },
+        {
+          "visit": 0.25,
+          "value": 6.725
+        },
+        {
+          "visit": 3.0,
+          "value": 6.411
+        },
+        {
+          "visit": 6.0,
+          "value": 6.404
+        },
+        {
+          "visit": 12.0,
+          "value": 6.889
+        },
+        {
+          "visit": 24.0,
+          "value": 6.351
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00451",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.377
+        },
+        {
+          "visit": 0.25,
+          "value": 7.088
+        },
+        {
+          "visit": 3.0,
+          "value": 5.566
+        },
+        {
+          "visit": 6.0,
+          "value": 4.531
+        },
+        {
+          "visit": 12.0,
+          "value": 4.009
+        },
+        {
+          "visit": 24.0,
+          "value": 3.762
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00715",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.617
+        },
+        {
+          "visit": 0.25,
+          "value": 6.674
+        },
+        {
+          "visit": 3.0,
+          "value": 6.268
+        },
+        {
+          "visit": 6.0,
+          "value": 5.067
+        },
+        {
+          "visit": 12.0,
+          "value": 6.808
+        },
+        {
+          "visit": 24.0,
+          "value": 4.776
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01220",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.87
+        },
+        {
+          "visit": 0.25,
+          "value": 7.922
+        },
+        {
+          "visit": 3.0,
+          "value": 7.274
+        },
+        {
+          "visit": 6.0,
+          "value": 6.991
+        },
+        {
+          "visit": 12.0,
+          "value": 6.889
+        },
+        {
+          "visit": 24.0,
+          "value": 5.925
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01837",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.564
+        },
+        {
+          "visit": 0.25,
+          "value": 8.006
+        },
+        {
+          "visit": 3.0,
+          "value": 7.241
+        },
+        {
+          "visit": 6.0,
+          "value": 8.277
+        },
+        {
+          "visit": 12.0,
+          "value": 8.233
+        },
+        {
+          "visit": 24.0,
+          "value": 8.736
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00967",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 4.165
+        },
+        {
+          "visit": 0.25,
+          "value": 2.98
+        },
+        {
+          "visit": 3.0,
+          "value": 3.325
+        },
+        {
+          "visit": 6.0,
+          "value": 3.425
+        },
+        {
+          "visit": 12.0,
+          "value": 2.173
+        },
+        {
+          "visit": 24.0,
+          "value": 2.786
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00313",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.475
+        },
+        {
+          "visit": 0.25,
+          "value": 5.276
+        },
+        {
+          "visit": 3.0,
+          "value": 2.472
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 3.15
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00295",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.488
+        },
+        {
+          "visit": 0.25,
+          "value": 5.875
+        },
+        {
+          "visit": 3.0,
+          "value": 3.183
+        },
+        {
+          "visit": 6.0,
+          "value": 2.341
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00211",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.117
+        },
+        {
+          "visit": 0.25,
+          "value": 5.729
+        },
+        {
+          "visit": 3.0,
+          "value": 2.623
+        },
+        {
+          "visit": 6.0,
+          "value": 2.752
+        },
+        {
+          "visit": 12.0,
+          "value": 2.379
+        },
+        {
+          "visit": 24.0,
+          "value": 2.779
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01996",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.376
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": 8.868
+        },
+        {
+          "visit": 6.0,
+          "value": 9.538
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 8.237
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01496",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 4.456
+        },
+        {
+          "visit": 0.25,
+          "value": 4.144
+        },
+        {
+          "visit": 3.0,
+          "value": 0.222
+        },
+        {
+          "visit": 6.0,
+          "value": 0.95
+        },
+        {
+          "visit": 12.0,
+          "value": 0.0
+        },
+        {
+          "visit": 24.0,
+          "value": 0.245
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00127",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 9.678
+        },
+        {
+          "visit": 3.0,
+          "value": 10.0
+        },
+        {
+          "visit": 6.0,
+          "value": 7.78
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01069",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.342
+        },
+        {
+          "visit": 0.25,
+          "value": 8.019
+        },
+        {
+          "visit": 3.0,
+          "value": 4.002
+        },
+        {
+          "visit": 6.0,
+          "value": 3.304
+        },
+        {
+          "visit": 12.0,
+          "value": 4.508
+        },
+        {
+          "visit": 24.0,
+          "value": 4.391
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01122",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.454
+        },
+        {
+          "visit": 0.25,
+          "value": 8.611
+        },
+        {
+          "visit": 3.0,
+          "value": 4.721
+        },
+        {
+          "visit": 6.0,
+          "value": 5.093
+        },
+        {
+          "visit": 12.0,
+          "value": 5.194
+        },
+        {
+          "visit": 24.0,
+          "value": 5.082
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01619",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 7.735
+        },
+        {
+          "visit": 3.0,
+          "value": 4.763
+        },
+        {
+          "visit": 6.0,
+          "value": 3.857
+        },
+        {
+          "visit": 12.0,
+          "value": 3.973
+        },
+        {
+          "visit": 24.0,
+          "value": 5.19
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01359",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.737
+        },
+        {
+          "visit": 0.25,
+          "value": 6.616
+        },
+        {
+          "visit": 3.0,
+          "value": 4.557
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 4.528
+        },
+        {
+          "visit": 24.0,
+          "value": 3.51
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01951",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.571
+        },
+        {
+          "visit": 0.25,
+          "value": 7.996
+        },
+        {
+          "visit": 3.0,
+          "value": 4.629
+        },
+        {
+          "visit": 6.0,
+          "value": 5.306
+        },
+        {
+          "visit": 12.0,
+          "value": 5.676
+        },
+        {
+          "visit": 24.0,
+          "value": 4.904
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00051",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.364
+        },
+        {
+          "visit": 0.25,
+          "value": 8.022
+        },
+        {
+          "visit": 3.0,
+          "value": 7.651
+        },
+        {
+          "visit": 6.0,
+          "value": 7.709
+        },
+        {
+          "visit": 12.0,
+          "value": 8.068
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00669",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.079
+        },
+        {
+          "visit": 0.25,
+          "value": 7.072
+        },
+        {
+          "visit": 3.0,
+          "value": 4.144
+        },
+        {
+          "visit": 6.0,
+          "value": 3.513
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01361",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.222
+        },
+        {
+          "visit": 0.25,
+          "value": 6.7
+        },
+        {
+          "visit": 3.0,
+          "value": 6.371
+        },
+        {
+          "visit": 6.0,
+          "value": 6.518
+        },
+        {
+          "visit": 12.0,
+          "value": 6.85
+        },
+        {
+          "visit": 24.0,
+          "value": 7.032
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00721",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.215
+        },
+        {
+          "visit": 0.25,
+          "value": 5.656
+        },
+        {
+          "visit": 3.0,
+          "value": 3.517
+        },
+        {
+          "visit": 6.0,
+          "value": 3.77
+        },
+        {
+          "visit": 12.0,
+          "value": 1.81
+        },
+        {
+          "visit": 24.0,
+          "value": 1.599
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00680",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.536
+        },
+        {
+          "visit": 0.25,
+          "value": 6.542
+        },
+        {
+          "visit": 3.0,
+          "value": 3.158
+        },
+        {
+          "visit": 6.0,
+          "value": 3.777
+        },
+        {
+          "visit": 12.0,
+          "value": 3.304
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01093",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.12
+        },
+        {
+          "visit": 0.25,
+          "value": 7.621
+        },
+        {
+          "visit": 3.0,
+          "value": 3.43
+        },
+        {
+          "visit": 6.0,
+          "value": 4.276
+        },
+        {
+          "visit": 12.0,
+          "value": 3.515
+        },
+        {
+          "visit": 24.0,
+          "value": 3.51
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00440",
+      "response": "Unknown",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.568
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01255",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.094
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 7.294
+        },
+        {
+          "visit": 12.0,
+          "value": 7.73
+        },
+        {
+          "visit": 24.0,
+          "value": 6.801
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01406",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.134
+        },
+        {
+          "visit": 0.25,
+          "value": 6.578
+        },
+        {
+          "visit": 3.0,
+          "value": 3.418
+        },
+        {
+          "visit": 6.0,
+          "value": 2.868
+        },
+        {
+          "visit": 12.0,
+          "value": 2.527
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01991",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.386
+        },
+        {
+          "visit": 0.25,
+          "value": 7.714
+        },
+        {
+          "visit": 3.0,
+          "value": 3.354
+        },
+        {
+          "visit": 6.0,
+          "value": 2.544
+        },
+        {
+          "visit": 12.0,
+          "value": 3.719
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01064",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.802
+        },
+        {
+          "visit": 0.25,
+          "value": 6.432
+        },
+        {
+          "visit": 3.0,
+          "value": 3.568
+        },
+        {
+          "visit": 6.0,
+          "value": 2.253
+        },
+        {
+          "visit": 12.0,
+          "value": 2.728
+        },
+        {
+          "visit": 24.0,
+          "value": 3.399
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01083",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.875
+        },
+        {
+          "visit": 0.25,
+          "value": 9.182
+        },
+        {
+          "visit": 3.0,
+          "value": 5.682
+        },
+        {
+          "visit": 6.0,
+          "value": 5.282
+        },
+        {
+          "visit": 12.0,
+          "value": 6.678
+        },
+        {
+          "visit": 24.0,
+          "value": 4.936
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00386",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.372
+        },
+        {
+          "visit": 0.25,
+          "value": 8.286
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 7.474
+        },
+        {
+          "visit": 12.0,
+          "value": 5.431
+        },
+        {
+          "visit": 24.0,
+          "value": 6.335
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01233",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.027
+        },
+        {
+          "visit": 0.25,
+          "value": 3.767
+        },
+        {
+          "visit": 3.0,
+          "value": 0.742
+        },
+        {
+          "visit": 6.0,
+          "value": 1.592
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00415",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.387
+        },
+        {
+          "visit": 0.25,
+          "value": 7.523
+        },
+        {
+          "visit": 3.0,
+          "value": 7.761
+        },
+        {
+          "visit": 6.0,
+          "value": 6.259
+        },
+        {
+          "visit": 12.0,
+          "value": 6.461
+        },
+        {
+          "visit": 24.0,
+          "value": 6.376
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00512",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.409
+        },
+        {
+          "visit": 0.25,
+          "value": 5.556
+        },
+        {
+          "visit": 3.0,
+          "value": 4.432
+        },
+        {
+          "visit": 6.0,
+          "value": 6.093
+        },
+        {
+          "visit": 12.0,
+          "value": 5.164
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00799",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.756
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 7.893
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 6.731
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01542",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.34
+        },
+        {
+          "visit": 0.25,
+          "value": 10.0
+        },
+        {
+          "visit": 3.0,
+          "value": 9.753
+        },
+        {
+          "visit": 6.0,
+          "value": 8.664
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01909",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.692
+        },
+        {
+          "visit": 0.25,
+          "value": 8.063
+        },
+        {
+          "visit": 3.0,
+          "value": 8.628
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 9.284
+        },
+        {
+          "visit": 24.0,
+          "value": 8.292
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01814",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.449
+        },
+        {
+          "visit": 0.25,
+          "value": 5.662
+        },
+        {
+          "visit": 3.0,
+          "value": 2.563
+        },
+        {
+          "visit": 6.0,
+          "value": 2.068
+        },
+        {
+          "visit": 12.0,
+          "value": 2.399
+        },
+        {
+          "visit": 24.0,
+          "value": 2.791
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00969",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.736
+        },
+        {
+          "visit": 0.25,
+          "value": 7.2
+        },
+        {
+          "visit": 3.0,
+          "value": 3.872
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00701",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.686
+        },
+        {
+          "visit": 0.25,
+          "value": 7.755
+        },
+        {
+          "visit": 3.0,
+          "value": 4.544
+        },
+        {
+          "visit": 6.0,
+          "value": 3.65
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00097",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.796
+        },
+        {
+          "visit": 0.25,
+          "value": 3.742
+        },
+        {
+          "visit": 3.0,
+          "value": 0.604
+        },
+        {
+          "visit": 6.0,
+          "value": 0.206
+        },
+        {
+          "visit": 12.0,
+          "value": 0.009
+        },
+        {
+          "visit": 24.0,
+          "value": 0.762
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00897",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.348
+        },
+        {
+          "visit": 0.25,
+          "value": 8.641
+        },
+        {
+          "visit": 3.0,
+          "value": 9.548
+        },
+        {
+          "visit": 6.0,
+          "value": 10.0
+        },
+        {
+          "visit": 12.0,
+          "value": 9.357
+        },
+        {
+          "visit": 24.0,
+          "value": 9.29
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00697",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.335
+        },
+        {
+          "visit": 0.25,
+          "value": 6.563
+        },
+        {
+          "visit": 3.0,
+          "value": 6.732
+        },
+        {
+          "visit": 6.0,
+          "value": 6.596
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01042",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.542
+        },
+        {
+          "visit": 0.25,
+          "value": 7.387
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 6.403
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 6.068
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01115",
+      "response": "Unknown",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.048
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00515",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.214
+        },
+        {
+          "visit": 0.25,
+          "value": 7.415
+        },
+        {
+          "visit": 3.0,
+          "value": 5.998
+        },
+        {
+          "visit": 6.0,
+          "value": 5.39
+        },
+        {
+          "visit": 12.0,
+          "value": 5.299
+        },
+        {
+          "visit": 24.0,
+          "value": 5.391
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01353",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.581
+        },
+        {
+          "visit": 0.25,
+          "value": 5.591
+        },
+        {
+          "visit": 3.0,
+          "value": 5.011
+        },
+        {
+          "visit": 6.0,
+          "value": 5.823
+        },
+        {
+          "visit": 12.0,
+          "value": 3.887
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01572",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.637
+        },
+        {
+          "visit": 0.25,
+          "value": 8.359
+        },
+        {
+          "visit": 3.0,
+          "value": 8.8
+        },
+        {
+          "visit": 6.0,
+          "value": 8.739
+        },
+        {
+          "visit": 12.0,
+          "value": 7.911
+        },
+        {
+          "visit": 24.0,
+          "value": 8.531
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01176",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.296
+        },
+        {
+          "visit": 0.25,
+          "value": 5.606
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 3.904
+        },
+        {
+          "visit": 12.0,
+          "value": 3.488
+        },
+        {
+          "visit": 24.0,
+          "value": 4.197
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00645",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.408
+        },
+        {
+          "visit": 0.25,
+          "value": 4.003
+        },
+        {
+          "visit": 3.0,
+          "value": 2.054
+        },
+        {
+          "visit": 6.0,
+          "value": 1.077
+        },
+        {
+          "visit": 12.0,
+          "value": 1.839
+        },
+        {
+          "visit": 24.0,
+          "value": 1.319
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00124",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.708
+        },
+        {
+          "visit": 0.25,
+          "value": 8.128
+        },
+        {
+          "visit": 3.0,
+          "value": 5.367
+        },
+        {
+          "visit": 6.0,
+          "value": 5.128
+        },
+        {
+          "visit": 12.0,
+          "value": 5.31
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00068",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.484
+        },
+        {
+          "visit": 0.25,
+          "value": 7.438
+        },
+        {
+          "visit": 3.0,
+          "value": 3.06
+        },
+        {
+          "visit": 6.0,
+          "value": 2.694
+        },
+        {
+          "visit": 12.0,
+          "value": 3.764
+        },
+        {
+          "visit": 24.0,
+          "value": 4.251
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00597",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.593
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": 3.916
+        },
+        {
+          "visit": 6.0,
+          "value": 3.98
+        },
+        {
+          "visit": 12.0,
+          "value": 4.674
+        },
+        {
+          "visit": 24.0,
+          "value": 3.942
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00768",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.782
+        },
+        {
+          "visit": 0.25,
+          "value": 7.676
+        },
+        {
+          "visit": 3.0,
+          "value": 5.094
+        },
+        {
+          "visit": 6.0,
+          "value": 3.912
+        },
+        {
+          "visit": 12.0,
+          "value": 3.601
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01114",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.921
+        },
+        {
+          "visit": 0.25,
+          "value": 8.778
+        },
+        {
+          "visit": 3.0,
+          "value": 5.321
+        },
+        {
+          "visit": 6.0,
+          "value": 5.683
+        },
+        {
+          "visit": 12.0,
+          "value": 5.553
+        },
+        {
+          "visit": 24.0,
+          "value": 5.803
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00121",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 5.119
+        },
+        {
+          "visit": 0.25,
+          "value": 5.59
+        },
+        {
+          "visit": 3.0,
+          "value": 4.327
+        },
+        {
+          "visit": 6.0,
+          "value": 5.302
+        },
+        {
+          "visit": 12.0,
+          "value": 5.978
+        },
+        {
+          "visit": 24.0,
+          "value": 5.11
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01039",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 8.9
+        },
+        {
+          "visit": 3.0,
+          "value": 5.555
+        },
+        {
+          "visit": 6.0,
+          "value": 5.511
+        },
+        {
+          "visit": 12.0,
+          "value": 5.506
+        },
+        {
+          "visit": 24.0,
+          "value": 4.395
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01283",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 10.0
+        },
+        {
+          "visit": 0.25,
+          "value": 7.933
+        },
+        {
+          "visit": 3.0,
+          "value": 5.353
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01091",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.853
+        },
+        {
+          "visit": 0.25,
+          "value": 8.662
+        },
+        {
+          "visit": 3.0,
+          "value": null
+        },
+        {
+          "visit": 6.0,
+          "value": 7.879
+        },
+        {
+          "visit": 12.0,
+          "value": 8.266
+        },
+        {
+          "visit": 24.0,
+          "value": 7.446
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00875",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.705
+        },
+        {
+          "visit": 0.25,
+          "value": 6.533
+        },
+        {
+          "visit": 3.0,
+          "value": 5.096
+        },
+        {
+          "visit": 6.0,
+          "value": 4.793
+        },
+        {
+          "visit": 12.0,
+          "value": 5.751
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00928",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.83
+        },
+        {
+          "visit": 0.25,
+          "value": null
+        },
+        {
+          "visit": 3.0,
+          "value": 4.222
+        },
+        {
+          "visit": 6.0,
+          "value": 3.724
+        },
+        {
+          "visit": 12.0,
+          "value": 4.929
+        },
+        {
+          "visit": 24.0,
+          "value": 4.753
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00808",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.773
+        },
+        {
+          "visit": 0.25,
+          "value": 5.4
+        },
+        {
+          "visit": 3.0,
+          "value": 2.632
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 1.749
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00454",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.953
+        },
+        {
+          "visit": 0.25,
+          "value": 7.387
+        },
+        {
+          "visit": 3.0,
+          "value": 4.407
+        },
+        {
+          "visit": 6.0,
+          "value": 5.947
+        },
+        {
+          "visit": 12.0,
+          "value": 5.543
+        },
+        {
+          "visit": 24.0,
+          "value": 5.01
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01610",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.798
+        },
+        {
+          "visit": 0.25,
+          "value": 9.268
+        },
+        {
+          "visit": 3.0,
+          "value": 6.902
+        },
+        {
+          "visit": 6.0,
+          "value": 7.655
+        },
+        {
+          "visit": 12.0,
+          "value": 8.279
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00284",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.723
+        },
+        {
+          "visit": 0.25,
+          "value": 7.307
+        },
+        {
+          "visit": 3.0,
+          "value": 7.601
+        },
+        {
+          "visit": 6.0,
+          "value": 7.401
+        },
+        {
+          "visit": 12.0,
+          "value": 7.274
+        },
+        {
+          "visit": 24.0,
+          "value": 8.9
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01331",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.199
+        },
+        {
+          "visit": 0.25,
+          "value": 7.271
+        },
+        {
+          "visit": 3.0,
+          "value": 3.691
+        },
+        {
+          "visit": 6.0,
+          "value": 3.776
+        },
+        {
+          "visit": 12.0,
+          "value": 3.522
+        },
+        {
+          "visit": 24.0,
+          "value": 4.844
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00734",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 7.981
+        },
+        {
+          "visit": 0.25,
+          "value": 5.799
+        },
+        {
+          "visit": 3.0,
+          "value": 2.782
+        },
+        {
+          "visit": 6.0,
+          "value": 3.385
+        },
+        {
+          "visit": 12.0,
+          "value": 2.452
+        },
+        {
+          "visit": 24.0,
+          "value": 2.705
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00661",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.503
+        },
+        {
+          "visit": 0.25,
+          "value": 7.85
+        },
+        {
+          "visit": 3.0,
+          "value": 4.877
+        },
+        {
+          "visit": 6.0,
+          "value": 4.896
+        },
+        {
+          "visit": 12.0,
+          "value": 5.805
+        },
+        {
+          "visit": 24.0,
+          "value": 5.467
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00071",
+      "response": "Response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 8.663
+        },
+        {
+          "visit": 0.25,
+          "value": 7.178
+        },
+        {
+          "visit": 3.0,
+          "value": 6.513
+        },
+        {
+          "visit": 6.0,
+          "value": 4.915
+        },
+        {
+          "visit": 12.0,
+          "value": 5.703
+        },
+        {
+          "visit": 24.0,
+          "value": 4.911
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00448",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.86
+        },
+        {
+          "visit": 0.25,
+          "value": 7.902
+        },
+        {
+          "visit": 3.0,
+          "value": 4.234
+        },
+        {
+          "visit": 6.0,
+          "value": 4.644
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 4.674
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-01435",
+      "response": "No MCID",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 9.616
+        },
+        {
+          "visit": 0.25,
+          "value": 8.909
+        },
+        {
+          "visit": 3.0,
+          "value": 8.976
+        },
+        {
+          "visit": 6.0,
+          "value": 9.721
+        },
+        {
+          "visit": 12.0,
+          "value": null
+        },
+        {
+          "visit": 24.0,
+          "value": 9.109
+        }
+      ]
+    },
+    {
+      "patient_id": "SYN-00505",
+      "response": "Strong response",
+      "values": [
+        {
+          "visit": 0.0,
+          "value": 6.58
+        },
+        {
+          "visit": 0.25,
+          "value": 6.199
+        },
+        {
+          "visit": 3.0,
+          "value": 2.5
+        },
+        {
+          "visit": 6.0,
+          "value": null
+        },
+        {
+          "visit": 12.0,
+          "value": 2.139
+        },
+        {
+          "visit": 24.0,
+          "value": null
+        }
+      ]
+    }
+  ],
+  "response_counts": {
+    "Early": 1183,
+    "Non": 523,
+    "Late": 294
+  },
+  "latent_class_counts": {
+    "Early": 1183,
+    "Non": 523,
+    "Late": 294
+  },
+  "observed_response_counts": {
+    "Strong response": 893,
+    "No MCID": 567,
+    "Response": 487,
+    "Unknown": 53
+  },
+  "mixed_model": {
+    "formula": "value ~ C(visit_months, Treatment(reference=0.0)) + baseline_z + age_z + female + depression + fusion + complication + C(visit_months, Treatment(reference=0.0)):baseline_z",
+    "n_observations": 10375,
+    "n_patients": 2000,
+    "fixed_effects": {
+      "Intercept": {
+        "estimate": 7.844836021481334,
+        "se": 0.05451649945207611,
+        "ci_low": 7.737985645992067,
+        "ci_high": 7.951686396970601,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": {
+        "estimate": -1.0395324780606965,
+        "se": 0.032395856819471394,
+        "ci_low": -1.1030271906751767,
+        "ci_high": -0.9760377654462162,
+        "p_value": 6.391785512811662e-226
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": {
+        "estimate": -3.181171289842018,
+        "se": 0.03261538567596525,
+        "ci_low": -3.2450962711087934,
+        "ci_high": -3.1172463085752424,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": {
+        "estimate": -3.1805782211725946,
+        "se": 0.03303073327238116,
+        "ci_low": -3.2453172687694103,
+        "ci_high": -3.115839173575779,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": {
+        "estimate": -3.2032949086767717,
+        "se": 0.03386840848399463,
+        "ci_low": -3.269675769519092,
+        "ci_high": -3.1369140478344515,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": {
+        "estimate": -3.2193130590496803,
+        "se": 0.03550519079478914,
+        "ci_low": -3.28890195427169,
+        "ci_high": -3.1497241638276705,
+        "p_value": 0.0
+      },
+      "baseline_z": {
+        "estimate": 1.4136638859250683,
+        "se": 0.03496795860605945,
+        "ci_low": 1.3451279464443044,
+        "ci_high": 1.4821998254058322,
+        "p_value": 0.0
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]:baseline_z": {
+        "estimate": -0.016816608190556255,
+        "se": 0.03245287097376619,
+        "ci_low": -0.0804230664940633,
+        "ci_high": 0.04678985011295079,
+        "p_value": 0.6043288286572461
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]:baseline_z": {
+        "estimate": -0.04817048764666916,
+        "se": 0.03252876583353571,
+        "ci_low": -0.11192569714193618,
+        "ci_high": 0.015584721848597854,
+        "p_value": 0.13864437989885992
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]:baseline_z": {
+        "estimate": -0.032545721544459685,
+        "se": 0.0330865236036404,
+        "ci_low": -0.09739411618122927,
+        "ci_high": 0.0323026730923099,
+        "p_value": 0.3252852147052506
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]:baseline_z": {
+        "estimate": -0.01885466028849224,
+        "se": 0.03410735698900111,
+        "ci_low": -0.08570385159478491,
+        "ci_high": 0.047994531017800435,
+        "p_value": 0.5803980926986425
+      },
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]:baseline_z": {
+        "estimate": -0.030406368412647815,
+        "se": 0.0353015468358397,
+        "ci_low": -0.09959612880944752,
+        "ci_high": 0.03878339198415189,
+        "p_value": 0.38905495915759636
+      },
+      "age_z": {
+        "estimate": 0.022072190769670083,
+        "se": 0.02847572339471338,
+        "ci_low": -0.03373920151769279,
+        "ci_high": 0.07788358305703295,
+        "p_value": 0.4382669275525294
+      },
+      "female": {
+        "estimate": 0.004098050288827852,
+        "se": 0.057622379837938456,
+        "ci_low": -0.10883973889701848,
+        "ci_high": 0.11703583947467419,
+        "p_value": 0.9433029878468775
+      },
+      "depression": {
+        "estimate": 0.04234190653309136,
+        "se": 0.07280421441416636,
+        "ci_low": -0.10035173164140657,
+        "ci_high": 0.1850355447075893,
+        "p_value": 0.5608456243847824
+      },
+      "fusion": {
+        "estimate": 0.04280315987141348,
+        "se": 0.061254292527880325,
+        "ci_low": -0.0772530473817129,
+        "ci_high": 0.16285936712453986,
+        "p_value": 0.48469069928607766
+      },
+      "complication": {
+        "estimate": -0.04988221634346867,
+        "se": 0.10637647848679757,
+        "ci_low": -0.25837628297979176,
+        "ci_high": 0.15861185029285443,
+        "p_value": 0.6391257579340647
+      },
+      "Group Var": {
+        "estimate": 1.4390136831314824,
+        "se": 0.057420105618565594,
+        "ci_low": 1.3264723441306079,
+        "ci_high": 1.5515550221323569,
+        "p_value": 1.3198434016753428e-138
+      }
+    },
+    "random_effect_variance": 1.4283707488661646,
+    "residual_variance": 0.99260400759904,
+    "icc": 0.589998200126501,
+    "converged": true,
+    "log_likelihood": -16824.410678757333,
+    "aic": null
+  },
+  "gee": {
+    "formula": "value ~ C(visit_months, Treatment(reference=0.0)) + baseline_z + age_z + female + depression + fusion + complication",
+    "params": {
+      "Intercept": 7.8453120460990515,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": -1.03988726441755,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": -3.1812956898281763,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": -3.180533316605162,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": -3.203380351212266,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": -3.219503527833534,
+      "baseline_z": 1.3901430317266008,
+      "age_z": 0.022217029592587957,
+      "female": 0.004181389330329748,
+      "depression": 0.042513239140191006,
+      "fusion": 0.042671352308022194,
+      "complication": -0.04996668761918265
+    },
+    "bse": {
+      "Intercept": 0.0430812567415948,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": 0.022457359126852396,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": 0.047622377547011686,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": 0.04560479512336163,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": 0.04416079418178563,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": 0.044706898835464026,
+      "baseline_z": 0.028159073209416206,
+      "age_z": 0.027976293521476254,
+      "female": 0.05759363852327027,
+      "depression": 0.0711026759872155,
+      "fusion": 0.061304002248027685,
+      "complication": 0.10479049693782712
+    },
+    "ci_low": {
+      "Intercept": 7.760874334476802,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": -1.0839028794940626,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": -3.2746338346784882,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": -3.269917072569279,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": -3.289933917337252,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": -3.3071274394115195,
+      "baseline_z": 1.3349522623981183,
+      "age_z": -0.03261549813042674,
+      "female": -0.10870006791389861,
+      "depression": -0.0968454449991723,
+      "fusion": -0.07748228420627457,
+      "complication": -0.2553522875393786
+    },
+    "ci_high": {
+      "Intercept": 7.929749757721301,
+      "C(visit_months, Treatment(reference=0.0))[T.0.25]": -0.9958716493410376,
+      "C(visit_months, Treatment(reference=0.0))[T.3.0]": -3.0879575449778645,
+      "C(visit_months, Treatment(reference=0.0))[T.6.0]": -3.0911495606410453,
+      "C(visit_months, Treatment(reference=0.0))[T.12.0]": -3.11682678508728,
+      "C(visit_months, Treatment(reference=0.0))[T.24.0]": -3.131879616255549,
+      "baseline_z": 1.4453338010550834,
+      "age_z": 0.07704955731560265,
+      "female": 0.1170628465745581,
+      "depression": 0.18187192327955432,
+      "fusion": 0.16282498882231897,
+      "complication": 0.15541891230101332
+    },
+    "n_observations": 10375,
+    "n_patients": 2000
+  },
+  "kaplan_meier": {
+    "curve": [
+      {
+        "time": 0.0,
+        "survival": 1.0,
+        "ci_low": 1.0,
+        "ci_high": 1.0
+      },
+      {
+        "time": 0.25,
+        "survival": 0.8423,
+        "ci_low": 0.8254,
+        "ci_high": 0.8578
+      },
+      {
+        "time": 3.0,
+        "survival": 0.3931,
+        "ci_low": 0.3713,
+        "ci_high": 0.4149
+      },
+      {
+        "time": 6.0,
+        "survival": 0.3282,
+        "ci_low": 0.3073,
+        "ci_high": 0.3493
+      },
+      {
+        "time": 12.0,
+        "survival": 0.2833,
+        "ci_low": 0.2631,
+        "ci_high": 0.3038
+      },
+      {
+        "time": 24.0,
+        "survival": 0.2494,
+        "ci_low": 0.2296,
+        "ci_high": 0.2697
+      }
+    ],
+    "summary": {
+      "n": 1947,
+      "events": 1420,
+      "median_time_to_mcid": 3.0,
+      "survival_at_3m": 0.39311799682967286,
+      "survival_at_12m": 0.2832808268559702,
+      "survival_at_24m": 0.24940245824978563
+    }
+  },
+  "cox": {
+    "rows": [
+      {
+        "covariate": "age_z",
+        "coef": -0.0075,
+        "hr": 0.9925,
+        "se": 0.0248,
+        "hr_low": 0.9454,
+        "hr_high": 1.042,
+        "p": 0.7629
+      },
+      {
+        "covariate": "female",
+        "coef": -0.0016,
+        "hr": 0.9984,
+        "se": 0.0502,
+        "hr_low": 0.9048,
+        "hr_high": 1.1016,
+        "p": 0.9738
+      },
+      {
+        "covariate": "baseline_z",
+        "coef": 0.0067,
+        "hr": 1.0067,
+        "se": 0.0249,
+        "hr_low": 0.9588,
+        "hr_high": 1.057,
+        "p": 0.7891
+      },
+      {
+        "covariate": "depression",
+        "coef": -0.0652,
+        "hr": 0.9369,
+        "se": 0.0643,
+        "hr_low": 0.826,
+        "hr_high": 1.0626,
+        "p": 0.3101
+      },
+      {
+        "covariate": "fusion",
+        "coef": -0.0521,
+        "hr": 0.9493,
+        "se": 0.0534,
+        "hr_low": 0.8549,
+        "hr_high": 1.054,
+        "p": 0.3296
+      },
+      {
+        "covariate": "complication",
+        "coef": 0.0029,
+        "hr": 1.0029,
+        "se": 0.0918,
+        "hr_low": 0.8376,
+        "hr_high": 1.2007,
+        "p": 0.9752
+      }
+    ],
+    "summary": {
+      "concordance": 0.5237677469800173,
+      "n": 1947,
+      "events": 1420,
+      "ph_test": [
+        {
+          "covariate": "age_z",
+          "test_statistic": 2.239727424338458,
+          "p": 0.1345046887552687,
+          "-log2(p)": 2.894271629718322
+        },
+        {
+          "covariate": "baseline_z",
+          "test_statistic": 2.9936770049074495,
+          "p": 0.08359016314517384,
+          "-log2(p)": 3.580523013218238
+        },
+        {
+          "covariate": "complication",
+          "test_statistic": 1.625939179751312,
+          "p": 0.20226563832597852,
+          "-log2(p)": 2.305676844824738
+        },
+        {
+          "covariate": "depression",
+          "test_statistic": 0.606225387637543,
+          "p": 0.4362125684398852,
+          "-log2(p)": 1.1968967564431556
+        },
+        {
+          "covariate": "female",
+          "test_statistic": 0.2923915669213709,
+          "p": 0.5886920183866508,
+          "-log2(p)": 0.7644150274746127
+        },
+        {
+          "covariate": "fusion",
+          "test_statistic": 0.3858250918499262,
+          "p": 0.5345021151570715,
+          "-log2(p)": 0.9037324378291925
+        }
+      ]
+    }
+  },
+  "predicted_trajectory": [
+    {
+      "visit_months": 0.0,
+      "recovery": 0.0,
+      "baseline_z": 0.0,
+      "age_z": 0.0,
+      "female": 0,
+      "depression": 0,
+      "fusion": 0,
+      "complication": 0,
+      "time_scaled": 0.0,
+      "predicted": 7.8448,
+      "ci_low": 7.738,
+      "ci_high": 7.9517
+    },
+    {
+      "visit_months": 0.25,
+      "recovery": 0.0952,
+      "baseline_z": 0.0,
+      "age_z": 0.0,
+      "female": 0,
+      "depression": 0,
+      "fusion": 0,
+      "complication": 0,
+      "time_scaled": 0.0104,
+      "predicted": 6.8053,
+      "ci_low": 6.6976,
+      "ci_high": 6.913
+    },
+    {
+      "visit_months": 3.0,
+      "recovery": 0.6988,
+      "baseline_z": 0.0,
+      "age_z": 0.0,
+      "female": 0,
+      "depression": 0,
+      "fusion": 0,
+      "complication": 0,
+      "time_scaled": 0.125,
+      "predicted": 4.6637,
+      "ci_low": 4.5558,
+      "ci_high": 4.7716
+    },
+    {
+      "visit_months": 6.0,
+      "recovery": 0.9093,
+      "baseline_z": 0.0,
+      "age_z": 0.0,
+      "female": 0,
+      "depression": 0,
+      "fusion": 0,
+      "complication": 0,
+      "time_scaled": 0.25,
+      "predicted": 4.6643,
+      "ci_low": 4.5558,
+      "ci_high": 4.7727
+    },
+    {
+      "visit_months": 12.0,
+      "recovery": 0.9918,
+      "baseline_z": 0.0,
+      "age_z": 0.0,
+      "female": 0,
+      "depression": 0,
+      "fusion": 0,
+      "complication": 0,
+      "time_scaled": 0.5,
+      "predicted": 4.6415,
+      "ci_low": 4.5322,
+      "ci_high": 4.7509
+    },
+    {
+      "visit_months": 24.0,
+      "recovery": 0.9999,
+      "baseline_z": 0.0,
+      "age_z": 0.0,
+      "female": 0,
+      "depression": 0,
+      "fusion": 0,
+      "complication": 0,
+      "time_scaled": 1.0,
+      "predicted": 4.6255,
+      "ci_low": 4.5141,
+      "ci_high": 4.7369
+    }
+  ]
+}
